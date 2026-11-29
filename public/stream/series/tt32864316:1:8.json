@@ -1,0 +1,139 @@
+{
+  "streams": [
+    {
+      "name": "🇪🇸 Español 1080p",
+      "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
+      "description": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)\n🎞️ WEB · AAC\n👤 16 💾 1.4 GB ⚙️ Torrentio",
+      "pick": "es",
+      "score": 13.22,
+      "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
+      "fileIdx": 7,
+      "language": "es",
+      "audioLangs": [
+        "es"
+      ],
+      "quality": "1080p",
+      "seeders": 16,
+      "sizeBytes": 1535450808,
+      "sizeLabel": "1.4 GB",
+      "release": {
+        "source": "WEB",
+        "codec": null,
+        "hdr": [],
+        "audio": [
+          "AAC"
+        ],
+        "channels": null
+      },
+      "providers": [
+        "torrentio"
+      ],
+      "providerNames": [
+        "Torrentio"
+      ],
+      "externalProviders": [
+        "nekoBT"
+      ],
+      "filename": "[Z-A] Fate strange Fake - S01E08v2 (WEB 1080p AAC) [0EF71667].mkv",
+      "trackers": [
+        "udp://tracker.opentrackr.org:1337/announce",
+        "udp://open.stealth.si:80/announce",
+        "udp://open.demonii.com:1337/announce",
+        "udp://exodus.desync.com:6969/announce",
+        "udp://tracker-udp.gbitt.info:80/announce",
+        "udp://tracker.bittor.pw:1337/announce",
+        "udp://tracker.corpscorp.online:80/announce",
+        "http://tracker.dler.com:6969/announce",
+        "udp://tracker2.dler.org:80/announce",
+        "udp://tracker.ducks.party:1984/announce"
+      ],
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.stealth.si:80/announce",
+        "tracker:udp://open.demonii.com:1337/announce",
+        "tracker:udp://exodus.desync.com:6969/announce",
+        "tracker:udp://tracker-udp.gbitt.info:80/announce",
+        "tracker:udp://tracker.bittor.pw:1337/announce",
+        "tracker:udp://tracker.corpscorp.online:80/announce",
+        "tracker:http://tracker.dler.com:6969/announce",
+        "tracker:udp://tracker2.dler.org:80/announce",
+        "tracker:udp://tracker.ducks.party:1984/announce",
+        "dht:4a0a008544267950fa146f00f63790ddd897eb13"
+      ],
+      "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce",
+      "behaviorHints": {
+        "bingeGroup": "peerflix-static-es",
+        "filename": "[Z-A] Fate strange Fake - S01E08v2 (WEB 1080p AAC) [0EF71667].mkv"
+      }
+    },
+    {
+      "name": "🇬🇧 Inglés 1080p",
+      "title": "[Yameii] Fate/strange Fake - S01E08 [English Dub] [CR WEB-DL 1080p H264 AAC] [5F050F01]",
+      "description": "[Yameii] Fate/strange Fake - S01E08 [English Dub] [CR WEB-DL 1080p H264 AAC] [5F050F01]\n🎞️ WEB-DL · AVC · AAC\n👤 117 💾 1.3 GB ⚙️ TorrentsDB+Torrentio",
+      "pick": "en",
+      "score": 8.44,
+      "infoHash": "1efd768404efd84e0c8fce2e44ba0ace5f573521",
+      "fileIdx": 0,
+      "language": "en",
+      "audioLangs": [
+        "en"
+      ],
+      "quality": "1080p",
+      "seeders": 117,
+      "sizeBytes": 1449551462,
+      "sizeLabel": "1.3 GB",
+      "release": {
+        "source": "WEB-DL",
+        "codec": "AVC",
+        "hdr": [],
+        "audio": [
+          "AAC"
+        ],
+        "channels": null
+      },
+      "providers": [
+        "torrentsdb",
+        "torrentio"
+      ],
+      "providerNames": [
+        "TorrentsDB",
+        "Torrentio"
+      ],
+      "externalProviders": [
+        "nyaa",
+        "NyaaSi"
+      ],
+      "filename": "[Yameii] Fate strange Fake - S01E08 [English Dub] [CR WEB-DL 1080p H264 AAC] [5F050F01].mkv",
+      "trackers": [
+        "udp://tracker.opentrackr.org:1337/announce",
+        "udp://open.stealth.si:80/announce",
+        "udp://open.demonii.com:1337/announce",
+        "udp://exodus.desync.com:6969/announce",
+        "udp://tracker-udp.gbitt.info:80/announce",
+        "udp://tracker.bittor.pw:1337/announce",
+        "udp://tracker.corpscorp.online:80/announce",
+        "http://tracker.dler.com:6969/announce",
+        "udp://tracker2.dler.org:80/announce",
+        "udp://tracker.ducks.party:1984/announce"
+      ],
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.stealth.si:80/announce",
+        "tracker:udp://open.demonii.com:1337/announce",
+        "tracker:udp://exodus.desync.com:6969/announce",
+        "tracker:udp://tracker-udp.gbitt.info:80/announce",
+        "tracker:udp://tracker.bittor.pw:1337/announce",
+        "tracker:udp://tracker.corpscorp.online:80/announce",
+        "tracker:http://tracker.dler.com:6969/announce",
+        "tracker:udp://tracker2.dler.org:80/announce",
+        "tracker:udp://tracker.ducks.party:1984/announce",
+        "dht:1efd768404efd84e0c8fce2e44ba0ace5f573521"
+      ],
+      "magnetUrl": "magnet:?xt=urn:btih:1efd768404efd84e0c8fce2e44ba0ace5f573521&dn=%5BYameii%5D%20Fate%2Fstrange%20Fake%20-%20S01E08%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5B5F050F01%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce",
+      "behaviorHints": {
+        "bingeGroup": "peerflix-static-en",
+        "filename": "[Yameii] Fate strange Fake - S01E08 [English Dub] [CR WEB-DL 1080p H264 AAC] [5F050F01].mkv"
+      }
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": "tt32864316:1:11",
+  "imdbId": "tt32864316",
+  "type": "series",
+  "season": 1,
+  "episode": 11,
+  "label": "Fate/strange Fake S01E11 – The Pale Knight",
+  "name": "Fate/Strange Fake",
+  "year": 2024,
+  "imdbRating": "8.1",
+  "providerUrls": {
+    "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:11.json",
+    "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:11.json",
+    "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:11.json",
+    "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:11.json",
+    "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:11.json",
+    "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:11.json"
+  },
+  "streamCount": 2,
+  "candidateCount": 63,
+  "picks": [
+    {
+      "pick": "es",
+      "name": "🇪🇸 Español 1080p",
+      "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
+      "quality": "1080p",
+      "seeders": 16,
+      "sizeBytes": 1546188227,
+      "sizeLabel": "1.4 GB",
+      "audioLangs": [
+        "es"
+      ],
+      "release": {
+        "source": "WEB",
+        "codec": null,
+        "hdr": [],
+        "audio": [
+          "AAC"
+        ],
+        "channels": null
+      },
+      "providers": [
+        "torrentio"
+      ],
+      "providerNames": [
+        "Torrentio"
+      ],
+      "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
+      "fileIdx": 10,
+      "score": 13.22,
+      "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
+    },
+    {
+      "pick": "en",
+      "name": "🇬🇧 Inglés 1080p",
+      "title": "[Raze] Fate Strange Fake - 11 x265 10bit 1080p 143.8561fps.mkv",
+      "quality": "1080p",
+      "seeders": 97,
+      "sizeBytes": 1007262106,
+      "sizeLabel": "961 MB",
+      "audioLangs": [
+        "en"
+      ],
+      "release": {
+        "source": null,
+        "codec": "HEVC",
+        "hdr": [],
+        "audio": [],
+        "channels": null
+      },
+      "providers": [
+        "torrentsdb",
+        "torrentio"
+      ],
+      "providerNames": [
+        "TorrentsDB",
+        "Torrentio"
+      ],
+      "infoHash": "0f54e4decb79be0b1b2abd1c14bc382c30c5c41a",
+      "fileIdx": 0,
+      "score": 8.21,
+      "magnetUrl": "magnet:?xt=urn:btih:0f54e4decb79be0b1b2abd1c14bc382c30c5c41a&dn=%5BRaze%5D%20Fate%20Strange%20Fake%20-%2011%20x265%2010bit%201080p%20143.8561fps.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
+    }
+  ],
+  "missing": [],
+  "bestSeeders": 97,
+  "qualities": [
+    "1080p"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "providers": [
+    "torrentio",
+    "torrentsdb"
+  ],
+  "warnings": [],
+  "errors": [
+    {
+      "provider": "ytztvio",
+      "error": "omitido tras 3 errores seguidos (HTTP 403)"
+    },
+    {
+      "provider": "brazuca",
+      "error": "omitido tras 9 avisos seguidos de límite de peticiones (HTTP 429)"
+    }
+  ],
+  "streams": [
+    {
+      "name": "🇪🇸 Español 1080p",
+      "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
+      "description": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)\n🎞️ WEB · AAC\n👤 16 💾 1.4 GB ⚙️ Torrentio",
+      "pick": "es",
+      "score": 13.22,
+      "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
+      "fileIdx": 10,
+      "language": "es",
+      "audioLangs": [
+        "es"
+      ],
+      "quality": "1080p",
+      "seeders": 16,
+      "sizeBytes": 1546188227,
+      "sizeLabel": "1.4 GB",
+      "release": {
+        "source": "WEB",
+        "codec": null,
+        "hdr": [],
+        "audio": [
+          "AAC"
+        ],
+        "channels": null
+      },
+      "providers": [
+        "torrentio"
+      ],
+      "providerNames": [
+        "Torrentio"
+      ],
+      "externalProviders": [
+        "nekoBT"
+      ],
+      "filename": "[Z-A] Fate strange Fake - S01E11v2 (WEB 1080p AAC) [51A81793].mkv",
+      "trackers": [
+        "udp://tracker.opentrackr.org:1337/announce",
+        "udp://open.stealth.si:80/announce",
+        "udp://open.demonii.com:1337/announce",
+        "udp://exodus.desync.com:6969/announce",
+        "udp://tracker-udp.gbitt.info:80/announce",
+        "udp://tracker.bittor.pw:1337/announce",
+        "udp://tracker.corpscorp.online:80/announce",
+        "http://tracker.dler.com:6969/announce",
+        "udp://tracker2.dler.org:80/announce",
+        "udp://tracker.ducks.party:1984/announce"
+      ],
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.stealth.si:80/announce",
+        "tracker:udp://open.demonii.com:1337/announce",
+        "tracker:udp://exodus.desync.com:6969/announce",
+        "tracker:udp://tracker-udp.gbitt.info:80/announce",
+        "tracker:udp://tracker.bittor.pw:1337/announce",
+        "tracker:udp://tracker.corpscorp.online:80/announce",
+        "tracker:http://tracker.dler.com:6969/announce",
+        "tracker:udp://tracker2.dler.org:80/announce",
+        "tracker:udp://tracker.ducks.party:1984/announce",
+        "dht:4a0a008544267950fa146f00f63790ddd897eb13"
+      ],
+      "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce",
+      "behaviorHints": {
+        "bingeGroup": "peerflix-static-es",
+        "filename": "[Z-A] Fate strange Fake - S01E11v2 (WEB 1080p AAC) [51A81793].mkv"
+      }
+    },
+    {
+      "name": "🇬🇧 Inglés 1080p",
+      "title": "[Raze] Fate Strange Fake - 11 x265 10bit 1080p 143.8561fps.mkv",
+      "description": "[Raze] Fate Strange Fake - 11 x265 10bit 1080p 143.8561fps.mkv\n🎞️ HEVC\n👤 97 💾 961 MB ⚙️ TorrentsDB+Torrentio",
+      "pick": "en",
+      "score": 8.21,
+      "infoHash": "0f54e4decb79be0b1b2abd1c14bc382c30c5c41a",
+      "fileIdx": 0,
+      "language": "en",
+      "audioLangs": [
+        "en"
+      ],
+      "quality": "1080p",
+      "seeders": 97,
+      "sizeBytes": 1007262106,
+      "sizeLabel": "961 MB",
+      "release": {
+        "source": null,
+        "codec": "HEVC",
+        "hdr": [],
+        "audio": [],
+        "channels": null
+      },
+      "providers": [
+        "torrentsdb",
+        "torrentio"
+      ],
+      "providerNames": [
+        "TorrentsDB",
+        "Torrentio"
+      ],
+      "externalProviders": [
+        "nyaa",
+        "NyaaSi"
+      ],
+      "filename": "[Raze] Fate Strange Fake - 11 x265 10bit 1080p 143.8561fps.mkv",
+      "trackers": [
+        "udp://tracker.opentrackr.org:1337/announce",
+        "udp://open.stealth.si:80/announce",
+        "udp://open.demonii.com:1337/announce",
+        "udp://exodus.desync.com:6969/announce",
+        "udp://tracker-udp.gbitt.info:80/announce",
+        "udp://tracker.bittor.pw:1337/announce",
+        "udp://tracker.corpscorp.online:80/announce",
+        "http://tracker.dler.com:6969/announce",
+        "udp://tracker2.dler.org:80/announce",
+        "udp://tracker.ducks.party:1984/announce"
+      ],
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.stealth.si:80/announce",
+        "tracker:udp://open.demonii.com:1337/announce",
+        "tracker:udp://exodus.desync.com:6969/announce",
+        "tracker:udp://tracker-udp.gbitt.info:80/announce",
+        "tracker:udp://tracker.bittor.pw:1337/announce",
+        "tracker:udp://tracker.corpscorp.online:80/announce",
+        "tracker:http://tracker.dler.com:6969/announce",
+        "tracker:udp://tracker2.dler.org:80/announce",
+        "tracker:udp://tracker.ducks.party:1984/announce",
+        "dht:0f54e4decb79be0b1b2abd1c14bc382c30c5c41a"
+      ],
+      "magnetUrl": "magnet:?xt=urn:btih:0f54e4decb79be0b1b2abd1c14bc382c30c5c41a&dn=%5BRaze%5D%20Fate%20Strange%20Fake%20-%2011%20x265%2010bit%201080p%20143.8561fps.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce",
+      "behaviorHints": {
+        "bingeGroup": "peerflix-static-en",
+        "filename": "[Raze] Fate Strange Fake - 11 x265 10bit 1080p 143.8561fps.mkv"
+      }
+    }
+  ]
+}
