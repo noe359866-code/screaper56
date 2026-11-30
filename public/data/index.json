@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T12:58:39.991Z",
-  "finishedAt": "2026-11-29T13:05:56.932Z",
+  "generatedAt": "2026-11-30T14:56:58.292Z",
+  "finishedAt": "2026-11-30T15:01:14.274Z",
   "mode": "live",
   "repository": {
     "slug": "noe359866-code/screaper56",
@@ -171,18 +171,18 @@
   ],
   "fixture": false,
   "dryRunDb": false,
-  "total": 16,
+  "total": 8,
   "movies": 3,
-  "episodes": 13,
-  "totalStreams": 27,
-  "totalCandidates": 922,
+  "episodes": 5,
+  "totalStreams": 8,
+  "totalCandidates": 165,
   "picks": {
-    "es": 12,
-    "en": 15
+    "es": 0,
+    "en": 8
   },
   "missing": {
-    "es": 4,
-    "en": 1
+    "es": 8,
+    "en": 0
   },
   "selection": {
     "perTitle": 2,
@@ -195,14 +195,14 @@
     "trackers": [
       "udp://tracker.opentrackr.org:1337/announce",
       "udp://open.stealth.si:80/announce",
+      "udp://tracker.torrent.eu.org:451/announce",
       "udp://open.demonii.com:1337/announce",
+      "udp://open.tracker.cl:1337/announce",
       "udp://exodus.desync.com:6969/announce",
-      "http://open.tracker.cl:1337/announce",
       "udp://tracker.qu.ax:6969/announce",
-      "udp://tracker-udp.gbitt.info:80/announce",
-      "udp://tracker.bittor.pw:1337/announce",
       "udp://tracker.corpscorp.online:80/announce",
-      "udp://tracker.dler.org:6969/announce"
+      "udp://tracker-udp.gbitt.info:80/announce",
+      "udp://tracker.bittor.pw:1337/announce"
     ]
   },
   "meta": {
@@ -242,20 +242,19 @@
         "torrentio": "https://torrentio.strem.fun/stream/movie/tt1999167.json",
         "ytztvio": "https://ytztvio.galacticcapsule.workers.dev/stream/movie/tt1999167.json",
         "torrentclaw": "https://torrentclaw.com/api/stremio/stream/movie/tt1999167.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/movie/tt1999167.json",
         "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/movie/tt1999167.json"
       },
       "streamCount": 1,
-      "candidateCount": 79,
+      "candidateCount": 72,
       "picks": [
         {
           "pick": "en",
           "name": "🇬🇧 Inglés 1080p",
           "title": "Gekijouban Naruto Shippuuden: Hi no Ishi o Tsugu Mono",
           "quality": "1080p",
-          "seeders": 15,
-          "sizeBytes": 864875971,
-          "sizeLabel": "825 MB",
+          "seeders": 7,
+          "sizeBytes": 7441030840,
+          "sizeLabel": "6.9 GB",
           "audioLangs": [
             "en"
           ],
@@ -263,27 +262,27 @@
             "source": null,
             "codec": null,
             "hdr": [],
-            "audio": [],
+            "audio": [
+              "DTS-HD"
+            ],
             "channels": null
           },
           "providers": [
-            "torrentsdb",
-            "torrentio"
+            "torrentsdb"
           ],
           "providerNames": [
-            "TorrentsDB",
-            "Torrentio"
+            "TorrentsDB"
           ],
-          "infoHash": "37dac909a189133648bf229aab6524e0ea31d825",
-          "fileIdx": 4,
-          "score": 7.03,
-          "magnetUrl": "magnet:?xt=urn:btih:37dac909a189133648bf229aab6524e0ea31d825&dn=Gekijouban%20Naruto%20Shippuuden%3A%20Hi%20no%20Ishi%20o%20Tsugu%20Mono&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
+          "infoHash": "d4cf4d5d2e86157c805fb135705dd09a15a5adf7",
+          "fileIdx": 7,
+          "score": 6.56,
+          "magnetUrl": "magnet:?xt=urn:btih:d4cf4d5d2e86157c805fb135705dd09a15a5adf7&dn=Gekijouban%20Naruto%20Shippuuden%3A%20Hi%20no%20Ishi%20o%20Tsugu%20Mono&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
         }
       ],
       "missing": [
         "es"
       ],
-      "bestSeeders": 15,
+      "bestSeeders": 7,
       "qualities": [
         "1080p"
       ],
@@ -291,13 +290,16 @@
         "en"
       ],
       "providers": [
-        "torrentio",
         "torrentsdb"
       ],
       "warnings": [
         "la etiqueta “Naruto Shippuden the Movie: Blood Prison (2011)” no cuadra: en IMDb es “Naruto Shippuden the Movie: Blood Prison (2014)”"
       ],
       "errors": [
+        {
+          "provider": "aniscraper",
+          "error": "timeout (12s)"
+        },
         {
           "provider": "brazuca",
           "error": "HTTP 429"
@@ -320,7 +322,6 @@
         "torrentio": "https://torrentio.strem.fun/stream/movie/tt7525514.json",
         "ytztvio": "https://ytztvio.galacticcapsule.workers.dev/stream/movie/tt7525514.json",
         "torrentclaw": "https://torrentclaw.com/api/stremio/stream/movie/tt7525514.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/movie/tt7525514.json",
         "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/movie/tt7525514.json"
       },
       "streamCount": 1,
@@ -350,18 +351,20 @@
             "torrentsdb",
             "torrentio",
             "ytztvio",
-            "torrentclaw"
+            "torrentclaw",
+            "stremthru"
           ],
           "providerNames": [
             "TorrentsDB",
             "Torrentio",
             "Ytztvio",
-            "TorrentClaw"
+            "TorrentClaw",
+            "StremThru Torz"
           ],
           "infoHash": "5a27824f286810c0014246612077f70e38b37ce7",
           "fileIdx": 0,
           "score": 7.19,
-          "magnetUrl": "magnet:?xt=urn:btih:5a27824f286810c0014246612077f70e38b37ce7&dn=Bad%20Reputation%202018%201080p%20WEBRip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.gmi.gd%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:5a27824f286810c0014246612077f70e38b37ce7&dn=Bad%20Reputation%202018%201080p%20WEBRip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
         }
       ],
       "missing": [
@@ -375,6 +378,7 @@
         "en"
       ],
       "providers": [
+        "stremthru",
         "torrentclaw",
         "torrentio",
         "torrentsdb",
@@ -382,6 +386,10 @@
       ],
       "warnings": [],
       "errors": [
+        {
+          "provider": "aniscraper",
+          "error": "timeout (12s)"
+        },
         {
           "provider": "brazuca",
           "error": "HTTP 429"
@@ -404,7 +412,6 @@
         "torrentio": "https://torrentio.strem.fun/stream/movie/tt0299910.json",
         "ytztvio": "https://ytztvio.galacticcapsule.workers.dev/stream/movie/tt0299910.json",
         "torrentclaw": "https://torrentclaw.com/api/stremio/stream/movie/tt0299910.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/movie/tt0299910.json",
         "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/movie/tt0299910.json"
       },
       "streamCount": 1,
@@ -437,7 +444,7 @@
           "infoHash": "d3ecac4210000cd29097c8b8f63d12d99095c90c",
           "fileIdx": null,
           "score": 0.17,
-          "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.gmi.gd%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
         }
       ],
       "missing": [
@@ -454,725 +461,43 @@
       "warnings": [],
       "errors": [
         {
+          "provider": "aniscraper",
+          "error": "timeout (12s)"
+        },
+        {
           "provider": "brazuca",
           "error": "HTTP 429"
         }
       ]
     },
     {
-      "id": "tt32864316:1:2",
-      "imdbId": "tt32864316",
+      "id": "tt28698590:1:2",
+      "imdbId": "tt28698590",
       "type": "series",
       "season": 1,
       "episode": 2,
-      "label": "Fate/strange Fake S01E02 – Ensemble Vs Pretense",
-      "name": "Fate/Strange Fake",
+      "label": "Protection S01E02 – Don't Trust Anyone",
+      "name": "Protection",
       "year": 2024,
-      "imdbRating": "8.1",
+      "imdbRating": "6.8",
       "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:2.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:2.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:2.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:2.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:2.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:2.json"
+        "peerflix": "https://peerflix.mov/stream/series/tt28698590:1:2.json",
+        "torrentsdb": "https://torrentsdb.com/stream/series/tt28698590:1:2.json",
+        "torrentio": "https://torrentio.strem.fun/stream/series/tt28698590:1:2.json",
+        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt28698590:1:2.json",
+        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt28698590:1:2.json"
       },
-      "streamCount": 2,
-      "candidateCount": 71,
+      "streamCount": 1,
+      "candidateCount": 13,
       "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1535450808,
-          "sizeLabel": "1.4 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 1,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
         {
           "pick": "en",
           "name": "🇬🇧 Inglés 1080p",
-          "title": "[H-Enc] Fate strange Fake (BDRip 1080p HEVC FLAC) | Fate/strange Fake",
+          "title": "Protection.S01.1080p.AMZN.WEB-DL.DDP2.0.H.264-RAWR",
           "quality": "1080p",
-          "seeders": 74,
-          "sizeBytes": 2287070085,
+          "seeders": 42,
+          "sizeBytes": 2244120412,
           "sizeLabel": "2.1 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [
-              "FLAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "d7b374d4554867e7ed5ce5227aca70072288442f",
-          "fileIdx": 2,
-          "score": 8.13,
-          "magnetUrl": "magnet:?xt=urn:btih:d7b374d4554867e7ed5ce5227aca70072288442f&dn=%5BH-Enc%5D%20Fate%20strange%20Fake%20(BDRip%201080p%20HEVC%20FLAC)%20%7C%20Fate%2Fstrange%20Fake&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 74,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:3",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 3,
-      "label": "Fate/strange Fake S01E03 – A Battle Without Heroes",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:3.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:3.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:3.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:3.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:3.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:3.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 68,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1513975972,
-          "sizeLabel": "1.4 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 2,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[H-Enc] Fate strange Fake (BDRip 1080p HEVC FLAC) | Fate/strange Fake",
-          "quality": "1080p",
-          "seeders": 74,
-          "sizeBytes": 2211908157,
-          "sizeLabel": "2.1 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [
-              "FLAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "d7b374d4554867e7ed5ce5227aca70072288442f",
-          "fileIdx": 3,
-          "score": 8.13,
-          "magnetUrl": "magnet:?xt=urn:btih:d7b374d4554867e7ed5ce5227aca70072288442f&dn=%5BH-Enc%5D%20Fate%20strange%20Fake%20(BDRip%201080p%20HEVC%20FLAC)%20%7C%20Fate%2Fstrange%20Fake&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 74,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:4",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 4,
-      "label": "Fate/strange Fake S01E04 – The Canon of Demigods",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:4.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:4.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:4.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:4.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:4.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:4.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 81,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1513975972,
-          "sizeLabel": "1.4 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 3,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[ASW] Fate Strange Fake - 04v2 [1080p HEVC x265 10Bit][AAC]",
-          "quality": "1080p",
-          "seeders": 158,
-          "sizeBytes": 395061494,
-          "sizeLabel": "377 MB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": null,
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb",
-            "torrentio"
-          ],
-          "providerNames": [
-            "TorrentsDB",
-            "Torrentio"
-          ],
-          "infoHash": "ea63308483e449c0d4b93d43d2d8278f884b317e",
-          "fileIdx": 0,
-          "score": 8.27,
-          "magnetUrl": "magnet:?xt=urn:btih:ea63308483e449c0d4b93d43d2d8278f884b317e&dn=%5BASW%5D%20Fate%20Strange%20Fake%20-%2004v2%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 158,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:5",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 5,
-      "label": "Fate/strange Fake S01E05 – Stars' Banquet",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:5.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:5.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:5.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:5.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:5.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:5.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 73,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Mo7tas] Fate/strange Fake + TV Special [BD 1080p] [Multi language subs]",
-          "quality": "1080p",
-          "seeders": 10,
-          "sizeBytes": 443170161,
-          "sizeLabel": "423 MB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": null,
-            "codec": null,
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "73c629998043c3c104e44b746ef1a44f345c4502",
-          "fileIdx": 4,
-          "score": 12.83,
-          "magnetUrl": "magnet:?xt=urn:btih:73c629998043c3c104e44b746ef1a44f345c4502&dn=%5BMo7tas%5D%20Fate%2Fstrange%20Fake%20%2B%20TV%20Special%20%5BBD%201080p%5D%20%5BMulti%20language%20subs%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[H-Enc] Fate strange Fake (BDRip 1080p HEVC FLAC) | Fate/strange Fake",
-          "quality": "1080p",
-          "seeders": 74,
-          "sizeBytes": 2469606195,
-          "sizeLabel": "2.3 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [
-              "FLAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "d7b374d4554867e7ed5ce5227aca70072288442f",
-          "fileIdx": 5,
-          "score": 8.13,
-          "magnetUrl": "magnet:?xt=urn:btih:d7b374d4554867e7ed5ce5227aca70072288442f&dn=%5BH-Enc%5D%20Fate%20strange%20Fake%20(BDRip%201080p%20HEVC%20FLAC)%20%7C%20Fate%2Fstrange%20Fake&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 74,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:6",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 6,
-      "label": "Fate/strange Fake S01E06 – The Wandering King's Rock 'n' Roll",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:6.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:6.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:6.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:6.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:6.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:6.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 72,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1535450808,
-          "sizeLabel": "1.4 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 5,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[H-Enc] Fate strange Fake (BDRip 1080p HEVC FLAC) | Fate/strange Fake",
-          "quality": "1080p",
-          "seeders": 74,
-          "sizeBytes": 2630667469,
-          "sizeLabel": "2.5 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [
-              "FLAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "d7b374d4554867e7ed5ce5227aca70072288442f",
-          "fileIdx": 6,
-          "score": 8.13,
-          "magnetUrl": "magnet:?xt=urn:btih:d7b374d4554867e7ed5ce5227aca70072288442f&dn=%5BH-Enc%5D%20Fate%20strange%20Fake%20(BDRip%201080p%20HEVC%20FLAC)%20%7C%20Fate%2Fstrange%20Fake&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 74,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:7",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 7,
-      "label": "Fate/strange Fake S01E07 – Back from Twilight, the God Is Come",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:7.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:7.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:7.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:7.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:7.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:7.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 68,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1535450808,
-          "sizeLabel": "1.4 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 6,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[H-Enc] Fate strange Fake (BDRip 1080p HEVC FLAC) | Fate/strange Fake",
-          "quality": "1080p",
-          "seeders": 74,
-          "sizeBytes": 2523293286,
-          "sizeLabel": "2.3 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [
-              "FLAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "d7b374d4554867e7ed5ce5227aca70072288442f",
-          "fileIdx": 7,
-          "score": 8.13,
-          "magnetUrl": "magnet:?xt=urn:btih:d7b374d4554867e7ed5ce5227aca70072288442f&dn=%5BH-Enc%5D%20Fate%20strange%20Fake%20(BDRip%201080p%20HEVC%20FLAC)%20%7C%20Fate%2Fstrange%20Fake&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 74,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:8",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 8,
-      "label": "Fate/strange Fake S01E08 – Backstage of a Third-rate Comedy",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:8.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:8.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:8.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:8.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:8.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:8.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 69,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1535450808,
-          "sizeLabel": "1.4 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 7,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[Yameii] Fate/strange Fake - S01E08 [English Dub] [CR WEB-DL 1080p H264 AAC] [5F050F01]",
-          "quality": "1080p",
-          "seeders": 117,
-          "sizeBytes": 1449551462,
-          "sizeLabel": "1.3 GB",
           "audioLangs": [
             "en"
           ],
@@ -1181,627 +506,49 @@
             "codec": "AVC",
             "hdr": [],
             "audio": [
-              "AAC"
+              "DD+"
             ],
-            "channels": null
+            "channels": "2.0"
           },
           "providers": [
             "torrentsdb",
-            "torrentio"
+            "torrentio",
+            "torrentclaw",
+            "stremthru"
           ],
           "providerNames": [
             "TorrentsDB",
-            "Torrentio"
+            "Torrentio",
+            "TorrentClaw",
+            "StremThru Torz"
           ],
-          "infoHash": "1efd768404efd84e0c8fce2e44ba0ace5f573521",
-          "fileIdx": 0,
-          "score": 8.44,
-          "magnetUrl": "magnet:?xt=urn:btih:1efd768404efd84e0c8fce2e44ba0ace5f573521&dn=%5BYameii%5D%20Fate%2Fstrange%20Fake%20-%20S01E08%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5B5F050F01%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
+          "infoHash": "bde9fbf19dd03326685a7f513f40db8e0dadd6d1",
+          "fileIdx": 1,
+          "score": 7.77,
+          "magnetUrl": "magnet:?xt=urn:btih:bde9fbf19dd03326685a7f513f40db8e0dadd6d1&dn=Protection.S01.1080p.AMZN.WEB-DL.DDP2.0.H.264-RAWR&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
         }
       ],
-      "missing": [],
-      "bestSeeders": 117,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "omitido tras 3 errores seguidos (HTTP 403)"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:9",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 9,
-      "label": "Fate/strange Fake S01E09 – The Nightmare Comes With the Dawn of London",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:9.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:9.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:9.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:9.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:9.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:9.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 66,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1535450808,
-          "sizeLabel": "1.4 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 8,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[H-Enc] Fate strange Fake (BDRip 1080p HEVC FLAC) | Fate/strange Fake",
-          "quality": "1080p",
-          "seeders": 74,
-          "sizeBytes": 2330019758,
-          "sizeLabel": "2.2 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [
-              "FLAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "d7b374d4554867e7ed5ce5227aca70072288442f",
-          "fileIdx": 9,
-          "score": 8.13,
-          "magnetUrl": "magnet:?xt=urn:btih:d7b374d4554867e7ed5ce5227aca70072288442f&dn=%5BH-Enc%5D%20Fate%20strange%20Fake%20(BDRip%201080p%20HEVC%20FLAC)%20%7C%20Fate%2Fstrange%20Fake&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 74,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "omitido tras 3 errores seguidos (HTTP 403)"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:10",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 10,
-      "label": "Fate/strange Fake S01E10 – Gold and Lion",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:10.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:10.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:10.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:10.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:10.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:10.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 62,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1524713390,
-          "sizeLabel": "1.4 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 9,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[H-Enc] Fate strange Fake (BDRip 1080p HEVC FLAC) | Fate/strange Fake",
-          "quality": "1080p",
-          "seeders": 74,
-          "sizeBytes": 2362232013,
-          "sizeLabel": "2.2 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [
-              "FLAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "d7b374d4554867e7ed5ce5227aca70072288442f",
-          "fileIdx": 10,
-          "score": 8.13,
-          "magnetUrl": "magnet:?xt=urn:btih:d7b374d4554867e7ed5ce5227aca70072288442f&dn=%5BH-Enc%5D%20Fate%20strange%20Fake%20(BDRip%201080p%20HEVC%20FLAC)%20%7C%20Fate%2Fstrange%20Fake&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 74,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "omitido tras 3 errores seguidos (HTTP 403)"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:11",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 11,
-      "label": "Fate/strange Fake S01E11 – The Pale Knight",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:11.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:11.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:11.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:11.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:11.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:11.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 63,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1546188227,
-          "sizeLabel": "1.4 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 10,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[Raze] Fate Strange Fake - 11 x265 10bit 1080p 143.8561fps.mkv",
-          "quality": "1080p",
-          "seeders": 97,
-          "sizeBytes": 1007262106,
-          "sizeLabel": "961 MB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": null,
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb",
-            "torrentio"
-          ],
-          "providerNames": [
-            "TorrentsDB",
-            "Torrentio"
-          ],
-          "infoHash": "0f54e4decb79be0b1b2abd1c14bc382c30c5c41a",
-          "fileIdx": 0,
-          "score": 8.21,
-          "magnetUrl": "magnet:?xt=urn:btih:0f54e4decb79be0b1b2abd1c14bc382c30c5c41a&dn=%5BRaze%5D%20Fate%20Strange%20Fake%20-%2011%20x265%2010bit%201080p%20143.8561fps.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 97,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "omitido tras 3 errores seguidos (HTTP 403)"
-        },
-        {
-          "provider": "brazuca",
-          "error": "omitido tras 9 avisos seguidos de límite de peticiones (HTTP 429)"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:12",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 12,
-      "label": "Fate/strange Fake S01E12 – At the End of the Rope",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:12.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:12.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:12.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:12.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:12.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:12.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 64,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1524713390,
-          "sizeLabel": "1.4 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 11,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[H-Enc] Fate strange Fake (BDRip 1080p HEVC FLAC) | Fate/strange Fake",
-          "quality": "1080p",
-          "seeders": 74,
-          "sizeBytes": 2383706849,
-          "sizeLabel": "2.2 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [
-              "FLAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "d7b374d4554867e7ed5ce5227aca70072288442f",
-          "fileIdx": 12,
-          "score": 8.13,
-          "magnetUrl": "magnet:?xt=urn:btih:d7b374d4554867e7ed5ce5227aca70072288442f&dn=%5BH-Enc%5D%20Fate%20strange%20Fake%20(BDRip%201080p%20HEVC%20FLAC)%20%7C%20Fate%2Fstrange%20Fake&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 74,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "omitido tras 3 errores seguidos (HTTP 403)"
-        },
-        {
-          "provider": "brazuca",
-          "error": "omitido tras 9 avisos seguidos de límite de peticiones (HTTP 429)"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:1:13",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 1,
-      "episode": 13,
-      "label": "Fate/strange Fake S01E13 – This Illusion Becomes Reality",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:1:13.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:1:13.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:1:13.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:1:13.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt32864316:1:13.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:1:13.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 64,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "[Z-A] Fate strange Fake S01 (WEB 1080p AAC)",
-          "quality": "1080p",
-          "seeders": 16,
-          "sizeBytes": 1578400481,
-          "sizeLabel": "1.5 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "WEB",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentio"
-          ],
-          "providerNames": [
-            "Torrentio"
-          ],
-          "infoHash": "4a0a008544267950fa146f00f63790ddd897eb13",
-          "fileIdx": 0,
-          "score": 13.22,
-          "magnetUrl": "magnet:?xt=urn:btih:4a0a008544267950fa146f00f63790ddd897eb13&dn=%5BZ-A%5D%20Fate%20strange%20Fake%20S01%20(WEB%201080p%20AAC)&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "[H-Enc] Fate strange Fake (BDRip 1080p HEVC FLAC) | Fate/strange Fake",
-          "quality": "1080p",
-          "seeders": 74,
-          "sizeBytes": 2501818450,
-          "sizeLabel": "2.3 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [
-              "FLAC"
-            ],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "d7b374d4554867e7ed5ce5227aca70072288442f",
-          "fileIdx": 13,
-          "score": 8.13,
-          "magnetUrl": "magnet:?xt=urn:btih:d7b374d4554867e7ed5ce5227aca70072288442f&dn=%5BH-Enc%5D%20Fate%20strange%20Fake%20(BDRip%201080p%20HEVC%20FLAC)%20%7C%20Fate%2Fstrange%20Fake&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 74,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "omitido tras 3 errores seguidos (HTTP 403)"
-        },
-        {
-          "provider": "brazuca",
-          "error": "omitido tras 9 avisos seguidos de límite de peticiones (HTTP 429)"
-        }
-      ]
-    },
-    {
-      "id": "tt32864316:2:1",
-      "imdbId": "tt32864316",
-      "type": "series",
-      "season": 2,
-      "episode": 1,
-      "label": "Fate/strange Fake S02E01 – Episode 1",
-      "name": "Fate/Strange Fake",
-      "year": 2024,
-      "imdbRating": "8.1",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt32864316:2:1.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt32864316:2:1.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt32864316:2:1.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt32864316:2:1.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt32864316:2:1.json"
-      },
-      "streamCount": 0,
-      "candidateCount": 0,
-      "picks": [],
       "missing": [
-        "es",
+        "es"
+      ],
+      "bestSeeders": 42,
+      "qualities": [
+        "1080p"
+      ],
+      "languages": [
         "en"
       ],
-      "bestSeeders": null,
-      "qualities": [],
-      "languages": [],
-      "providers": [],
+      "providers": [
+        "stremthru",
+        "torrentclaw",
+        "torrentio",
+        "torrentsdb"
+      ],
       "warnings": [],
       "errors": [
         {
           "provider": "ytztvio",
-          "error": "omitido tras 3 errores seguidos (HTTP 403)"
+          "error": "HTTP 403"
         },
         {
           "provider": "aniscraper",
@@ -1809,7 +556,364 @@
         },
         {
           "provider": "brazuca",
-          "error": "omitido tras 9 avisos seguidos de límite de peticiones (HTTP 429)"
+          "error": "HTTP 429"
+        }
+      ]
+    },
+    {
+      "id": "tt28698590:1:3",
+      "imdbId": "tt28698590",
+      "type": "series",
+      "season": 1,
+      "episode": 3,
+      "label": "Protection S01E03 – Pressure",
+      "name": "Protection",
+      "year": 2024,
+      "imdbRating": "6.8",
+      "providerUrls": {
+        "peerflix": "https://peerflix.mov/stream/series/tt28698590:1:3.json",
+        "torrentsdb": "https://torrentsdb.com/stream/series/tt28698590:1:3.json",
+        "torrentio": "https://torrentio.strem.fun/stream/series/tt28698590:1:3.json",
+        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt28698590:1:3.json",
+        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt28698590:1:3.json"
+      },
+      "streamCount": 1,
+      "candidateCount": 15,
+      "picks": [
+        {
+          "pick": "en",
+          "name": "🇬🇧 Inglés 1080p",
+          "title": "Protection S01E03 Pressure 1080p AMZN WEB-DL DDP2 0 H 264-RAWR",
+          "quality": "1080p",
+          "seeders": 49,
+          "sizeBytes": 2501818450,
+          "sizeLabel": "2.3 GB",
+          "audioLangs": [
+            "en"
+          ],
+          "release": {
+            "source": "WEB-DL",
+            "codec": "AVC",
+            "hdr": [],
+            "audio": [
+              "DD+"
+            ],
+            "channels": "2.0"
+          },
+          "providers": [
+            "torrentsdb",
+            "torrentio",
+            "torrentclaw",
+            "stremthru"
+          ],
+          "providerNames": [
+            "TorrentsDB",
+            "Torrentio",
+            "TorrentClaw",
+            "StremThru Torz"
+          ],
+          "infoHash": "db9f447f8f78928cfd16da582e89d0e87724581b",
+          "fileIdx": 0,
+          "score": 7.9,
+          "magnetUrl": "magnet:?xt=urn:btih:db9f447f8f78928cfd16da582e89d0e87724581b&dn=Protection%20S01E03%20Pressure%201080p%20AMZN%20WEB-DL%20DDP2%200%20H%20264-RAWR&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
+        }
+      ],
+      "missing": [
+        "es"
+      ],
+      "bestSeeders": 49,
+      "qualities": [
+        "1080p"
+      ],
+      "languages": [
+        "en"
+      ],
+      "providers": [
+        "stremthru",
+        "torrentclaw",
+        "torrentio",
+        "torrentsdb"
+      ],
+      "warnings": [],
+      "errors": [
+        {
+          "provider": "ytztvio",
+          "error": "HTTP 403"
+        },
+        {
+          "provider": "aniscraper",
+          "error": "timeout (12s)"
+        },
+        {
+          "provider": "brazuca",
+          "error": "HTTP 429"
+        }
+      ]
+    },
+    {
+      "id": "tt28698590:1:4",
+      "imdbId": "tt28698590",
+      "type": "series",
+      "season": 1,
+      "episode": 4,
+      "label": "Protection S01E04 – Sabotage",
+      "name": "Protection",
+      "year": 2024,
+      "imdbRating": "6.8",
+      "providerUrls": {
+        "peerflix": "https://peerflix.mov/stream/series/tt28698590:1:4.json",
+        "torrentsdb": "https://torrentsdb.com/stream/series/tt28698590:1:4.json",
+        "torrentio": "https://torrentio.strem.fun/stream/series/tt28698590:1:4.json",
+        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt28698590:1:4.json",
+        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt28698590:1:4.json"
+      },
+      "streamCount": 1,
+      "candidateCount": 16,
+      "picks": [
+        {
+          "pick": "en",
+          "name": "🇬🇧 Inglés 1080p",
+          "title": "Protection.S01.1080p.AMZN.WEB-DL.DDP2.0.H.264-RAWR",
+          "quality": "1080p",
+          "seeders": 42,
+          "sizeBytes": 2308544922,
+          "sizeLabel": "2.2 GB",
+          "audioLangs": [
+            "en"
+          ],
+          "release": {
+            "source": "WEB-DL",
+            "codec": "AVC",
+            "hdr": [],
+            "audio": [
+              "DD+"
+            ],
+            "channels": "2.0"
+          },
+          "providers": [
+            "torrentsdb",
+            "torrentio",
+            "torrentclaw"
+          ],
+          "providerNames": [
+            "TorrentsDB",
+            "Torrentio",
+            "TorrentClaw"
+          ],
+          "infoHash": "bde9fbf19dd03326685a7f513f40db8e0dadd6d1",
+          "fileIdx": 3,
+          "score": 7.77,
+          "magnetUrl": "magnet:?xt=urn:btih:bde9fbf19dd03326685a7f513f40db8e0dadd6d1&dn=Protection.S01.1080p.AMZN.WEB-DL.DDP2.0.H.264-RAWR&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
+        }
+      ],
+      "missing": [
+        "es"
+      ],
+      "bestSeeders": 42,
+      "qualities": [
+        "1080p"
+      ],
+      "languages": [
+        "en"
+      ],
+      "providers": [
+        "torrentclaw",
+        "torrentio",
+        "torrentsdb"
+      ],
+      "warnings": [],
+      "errors": [
+        {
+          "provider": "ytztvio",
+          "error": "HTTP 403"
+        },
+        {
+          "provider": "aniscraper",
+          "error": "timeout (12s)"
+        },
+        {
+          "provider": "brazuca",
+          "error": "HTTP 429"
+        }
+      ]
+    },
+    {
+      "id": "tt28698590:1:5",
+      "imdbId": "tt28698590",
+      "type": "series",
+      "season": 1,
+      "episode": 5,
+      "label": "Protection S01E05 – In Too Deep",
+      "name": "Protection",
+      "year": 2024,
+      "imdbRating": "6.8",
+      "providerUrls": {
+        "peerflix": "https://peerflix.mov/stream/series/tt28698590:1:5.json",
+        "torrentsdb": "https://torrentsdb.com/stream/series/tt28698590:1:5.json",
+        "torrentio": "https://torrentio.strem.fun/stream/series/tt28698590:1:5.json",
+        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt28698590:1:5.json",
+        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt28698590:1:5.json"
+      },
+      "streamCount": 1,
+      "candidateCount": 14,
+      "picks": [
+        {
+          "pick": "en",
+          "name": "🇬🇧 Inglés 1080p",
+          "title": "Protection S01E05 in Too Deep 1080p AMZN WEB-DL DDP2 0 H 264-RAWR",
+          "quality": "1080p",
+          "seeders": 54,
+          "sizeBytes": 2104533975,
+          "sizeLabel": "2.0 GB",
+          "audioLangs": [
+            "en"
+          ],
+          "release": {
+            "source": "WEB-DL",
+            "codec": "AVC",
+            "hdr": [],
+            "audio": [
+              "DD+"
+            ],
+            "channels": "2.0"
+          },
+          "providers": [
+            "torrentsdb",
+            "torrentio",
+            "torrentclaw",
+            "stremthru"
+          ],
+          "providerNames": [
+            "TorrentsDB",
+            "Torrentio",
+            "TorrentClaw",
+            "StremThru Torz"
+          ],
+          "infoHash": "ea29374dd2481eff6eac97970aa2e9e9949f44cb",
+          "fileIdx": 0,
+          "score": 7.99,
+          "magnetUrl": "magnet:?xt=urn:btih:ea29374dd2481eff6eac97970aa2e9e9949f44cb&dn=Protection%20S01E05%20in%20Too%20Deep%201080p%20AMZN%20WEB-DL%20DDP2%200%20H%20264-RAWR&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
+        }
+      ],
+      "missing": [
+        "es"
+      ],
+      "bestSeeders": 54,
+      "qualities": [
+        "1080p"
+      ],
+      "languages": [
+        "en"
+      ],
+      "providers": [
+        "stremthru",
+        "torrentclaw",
+        "torrentio",
+        "torrentsdb"
+      ],
+      "warnings": [],
+      "errors": [
+        {
+          "provider": "ytztvio",
+          "error": "HTTP 403"
+        },
+        {
+          "provider": "aniscraper",
+          "error": "timeout (12s)"
+        },
+        {
+          "provider": "brazuca",
+          "error": "HTTP 429"
+        }
+      ]
+    },
+    {
+      "id": "tt28698590:1:6",
+      "imdbId": "tt28698590",
+      "type": "series",
+      "season": 1,
+      "episode": 6,
+      "label": "Protection S01E06 – Conspiracy",
+      "name": "Protection",
+      "year": 2024,
+      "imdbRating": "6.8",
+      "providerUrls": {
+        "peerflix": "https://peerflix.mov/stream/series/tt28698590:1:6.json",
+        "torrentsdb": "https://torrentsdb.com/stream/series/tt28698590:1:6.json",
+        "torrentio": "https://torrentio.strem.fun/stream/series/tt28698590:1:6.json",
+        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt28698590:1:6.json",
+        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt28698590:1:6.json"
+      },
+      "streamCount": 1,
+      "candidateCount": 13,
+      "picks": [
+        {
+          "pick": "en",
+          "name": "🇬🇧 Inglés 1080p",
+          "title": "Protection.S01.1080p.AMZN.WEB-DL.DDP2.0.H.264-RAWR",
+          "quality": "1080p",
+          "seeders": 42,
+          "sizeBytes": 1964947538,
+          "sizeLabel": "1.8 GB",
+          "audioLangs": [
+            "en"
+          ],
+          "release": {
+            "source": "WEB-DL",
+            "codec": "AVC",
+            "hdr": [],
+            "audio": [
+              "DD+"
+            ],
+            "channels": "2.0"
+          },
+          "providers": [
+            "torrentsdb",
+            "torrentio",
+            "torrentclaw",
+            "stremthru"
+          ],
+          "providerNames": [
+            "TorrentsDB",
+            "Torrentio",
+            "TorrentClaw",
+            "StremThru Torz"
+          ],
+          "infoHash": "bde9fbf19dd03326685a7f513f40db8e0dadd6d1",
+          "fileIdx": 5,
+          "score": 7.77,
+          "magnetUrl": "magnet:?xt=urn:btih:bde9fbf19dd03326685a7f513f40db8e0dadd6d1&dn=Protection.S01.1080p.AMZN.WEB-DL.DDP2.0.H.264-RAWR&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
+        }
+      ],
+      "missing": [
+        "es"
+      ],
+      "bestSeeders": 42,
+      "qualities": [
+        "1080p"
+      ],
+      "languages": [
+        "en"
+      ],
+      "providers": [
+        "stremthru",
+        "torrentclaw",
+        "torrentio",
+        "torrentsdb"
+      ],
+      "warnings": [],
+      "errors": [
+        {
+          "provider": "ytztvio",
+          "error": "HTTP 403"
+        },
+        {
+          "provider": "aniscraper",
+          "error": "timeout (12s)"
+        },
+        {
+          "provider": "brazuca",
+          "error": "HTTP 429"
         }
       ]
     }
@@ -1820,9 +924,21 @@
   "errors": [
     {
       "id": "tt1999167",
+      "provider": "aniscraper",
+      "label": "Naruto Shippuden the Movie: Blood Prison (2011)",
+      "error": "timeout (12s)"
+    },
+    {
+      "id": "tt1999167",
       "provider": "brazuca",
       "label": "Naruto Shippuden the Movie: Blood Prison (2011)",
       "error": "HTTP 429"
+    },
+    {
+      "id": "tt7525514",
+      "provider": "aniscraper",
+      "label": "Bad Reputation (2018)",
+      "error": "timeout (12s)"
     },
     {
       "id": "tt7525514",
@@ -1832,311 +948,222 @@
     },
     {
       "id": "tt0299910",
+      "provider": "aniscraper",
+      "label": "Full Metal Yakuza (1997)",
+      "error": "timeout (12s)"
+    },
+    {
+      "id": "tt0299910",
       "provider": "brazuca",
       "label": "Full Metal Yakuza (1997)",
       "error": "HTTP 429"
     },
     {
-      "id": "tt32864316:1:2",
+      "id": "tt28698590:1:2",
       "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E02 – Ensemble Vs Pretense",
+      "label": "Protection S01E02 – Don't Trust Anyone",
       "error": "HTTP 403"
     },
     {
-      "id": "tt32864316:1:2",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E02 – Ensemble Vs Pretense",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt32864316:1:3",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E03 – A Battle Without Heroes",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "tt32864316:1:3",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E03 – A Battle Without Heroes",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt32864316:1:4",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E04 – The Canon of Demigods",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "tt32864316:1:4",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E04 – The Canon of Demigods",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt32864316:1:5",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E05 – Stars' Banquet",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "tt32864316:1:5",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E05 – Stars' Banquet",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt32864316:1:6",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E06 – The Wandering King's Rock 'n' Roll",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "tt32864316:1:6",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E06 – The Wandering King's Rock 'n' Roll",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt32864316:1:7",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E07 – Back from Twilight, the God Is Come",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "tt32864316:1:7",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E07 – Back from Twilight, the God Is Come",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt32864316:1:8",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E08 – Backstage of a Third-rate Comedy",
-      "error": "omitido tras 3 errores seguidos (HTTP 403)",
-      "skipped": true
-    },
-    {
-      "id": "tt32864316:1:8",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E08 – Backstage of a Third-rate Comedy",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt32864316:1:9",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E09 – The Nightmare Comes With the Dawn of London",
-      "error": "omitido tras 3 errores seguidos (HTTP 403)",
-      "skipped": true
-    },
-    {
-      "id": "tt32864316:1:9",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E09 – The Nightmare Comes With the Dawn of London",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt32864316:1:10",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E10 – Gold and Lion",
-      "error": "omitido tras 3 errores seguidos (HTTP 403)",
-      "skipped": true
-    },
-    {
-      "id": "tt32864316:1:10",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E10 – Gold and Lion",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt32864316:1:11",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E11 – The Pale Knight",
-      "error": "omitido tras 3 errores seguidos (HTTP 403)",
-      "skipped": true
-    },
-    {
-      "id": "tt32864316:1:11",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E11 – The Pale Knight",
-      "error": "omitido tras 9 avisos seguidos de límite de peticiones (HTTP 429)",
-      "skipped": true
-    },
-    {
-      "id": "tt32864316:1:12",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E12 – At the End of the Rope",
-      "error": "omitido tras 3 errores seguidos (HTTP 403)",
-      "skipped": true
-    },
-    {
-      "id": "tt32864316:1:12",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E12 – At the End of the Rope",
-      "error": "omitido tras 9 avisos seguidos de límite de peticiones (HTTP 429)",
-      "skipped": true
-    },
-    {
-      "id": "tt32864316:1:13",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S01E13 – This Illusion Becomes Reality",
-      "error": "omitido tras 3 errores seguidos (HTTP 403)",
-      "skipped": true
-    },
-    {
-      "id": "tt32864316:1:13",
-      "provider": "brazuca",
-      "label": "Fate/strange Fake S01E13 – This Illusion Becomes Reality",
-      "error": "omitido tras 9 avisos seguidos de límite de peticiones (HTTP 429)",
-      "skipped": true
-    },
-    {
-      "id": "tt32864316:2:1",
-      "provider": "ytztvio",
-      "label": "Fate/strange Fake S02E01 – Episode 1",
-      "error": "omitido tras 3 errores seguidos (HTTP 403)",
-      "skipped": true
-    },
-    {
-      "id": "tt32864316:2:1",
+      "id": "tt28698590:1:2",
       "provider": "aniscraper",
-      "label": "Fate/strange Fake S02E01 – Episode 1",
+      "label": "Protection S01E02 – Don't Trust Anyone",
       "error": "timeout (12s)"
     },
     {
-      "id": "tt32864316:2:1",
+      "id": "tt28698590:1:2",
       "provider": "brazuca",
-      "label": "Fate/strange Fake S02E01 – Episode 1",
-      "error": "omitido tras 9 avisos seguidos de límite de peticiones (HTTP 429)",
-      "skipped": true
+      "label": "Protection S01E02 – Don't Trust Anyone",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "tt28698590:1:3",
+      "provider": "ytztvio",
+      "label": "Protection S01E03 – Pressure",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "tt28698590:1:3",
+      "provider": "aniscraper",
+      "label": "Protection S01E03 – Pressure",
+      "error": "timeout (12s)"
+    },
+    {
+      "id": "tt28698590:1:3",
+      "provider": "brazuca",
+      "label": "Protection S01E03 – Pressure",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "tt28698590:1:4",
+      "provider": "ytztvio",
+      "label": "Protection S01E04 – Sabotage",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "tt28698590:1:4",
+      "provider": "aniscraper",
+      "label": "Protection S01E04 – Sabotage",
+      "error": "timeout (12s)"
+    },
+    {
+      "id": "tt28698590:1:4",
+      "provider": "brazuca",
+      "label": "Protection S01E04 – Sabotage",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "tt28698590:1:5",
+      "provider": "ytztvio",
+      "label": "Protection S01E05 – In Too Deep",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "tt28698590:1:5",
+      "provider": "aniscraper",
+      "label": "Protection S01E05 – In Too Deep",
+      "error": "timeout (12s)"
+    },
+    {
+      "id": "tt28698590:1:5",
+      "provider": "brazuca",
+      "label": "Protection S01E05 – In Too Deep",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "tt28698590:1:6",
+      "provider": "ytztvio",
+      "label": "Protection S01E06 – Conspiracy",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "tt28698590:1:6",
+      "provider": "aniscraper",
+      "label": "Protection S01E06 – Conspiracy",
+      "error": "timeout (12s)"
+    },
+    {
+      "id": "tt28698590:1:6",
+      "provider": "brazuca",
+      "label": "Protection S01E06 – Conspiracy",
+      "error": "HTTP 429"
     }
   ],
   "perProviderStats": {
     "peerflix": {
-      "requests": 16,
-      "ok": 16,
+      "requests": 8,
+      "ok": 8,
       "errors": 0,
       "skipped": 0,
       "streams": 0,
       "rateLimited": 0,
-      "avgMs": 254,
+      "avgMs": 394,
       "picks": 0,
       "uniquePicks": 0
     },
     "torrentsdb": {
-      "requests": 16,
-      "ok": 16,
+      "requests": 8,
+      "ok": 8,
       "errors": 0,
       "skipped": 0,
-      "streams": 289,
+      "streams": 54,
       "rateLimited": 0,
-      "avgMs": 198,
-      "picks": 14,
-      "uniquePicks": 9
+      "avgMs": 213,
+      "picks": 7,
+      "uniquePicks": 1
     },
     "torrentio": {
-      "requests": 16,
-      "ok": 16,
+      "requests": 8,
+      "ok": 8,
       "errors": 0,
       "skipped": 0,
-      "streams": 813,
+      "streams": 127,
       "rateLimited": 0,
-      "avgMs": 352,
-      "picks": 17,
-      "uniquePicks": 12
+      "avgMs": 344,
+      "picks": 6,
+      "uniquePicks": 0
     },
     "ytztvio": {
-      "requests": 9,
+      "requests": 8,
       "ok": 3,
-      "errors": 6,
-      "skipped": 7,
+      "errors": 5,
+      "skipped": 0,
       "streams": 4,
       "rateLimited": 0,
-      "avgMs": 14166,
+      "avgMs": 13371,
       "picks": 1,
       "uniquePicks": 0
     },
     "torrentclaw": {
-      "requests": 16,
-      "ok": 16,
+      "requests": 8,
+      "ok": 8,
       "errors": 0,
       "skipped": 0,
-      "streams": 212,
+      "streams": 82,
       "rateLimited": 0,
-      "avgMs": 526,
-      "picks": 2,
+      "avgMs": 467,
+      "picks": 7,
       "uniquePicks": 1
     },
     "aniscraper": {
-      "requests": 16,
-      "ok": 15,
-      "errors": 1,
+      "requests": 8,
+      "ok": 0,
+      "errors": 8,
       "skipped": 0,
-      "streams": 104,
+      "streams": 0,
       "rateLimited": 0,
-      "avgMs": 5514,
+      "avgMs": 38443,
       "picks": 0,
       "uniquePicks": 0
     },
     "stremthru": {
-      "requests": 16,
-      "ok": 16,
+      "requests": 8,
+      "ok": 8,
       "errors": 0,
       "skipped": 0,
-      "streams": 0,
+      "streams": 44,
       "rateLimited": 0,
-      "avgMs": 211,
-      "picks": 0,
+      "avgMs": 333,
+      "picks": 5,
       "uniquePicks": 0
     },
     "brazuca": {
-      "requests": 12,
+      "requests": 8,
       "ok": 0,
-      "errors": 12,
-      "skipped": 4,
+      "errors": 8,
+      "skipped": 0,
       "streams": 0,
-      "rateLimited": 12,
-      "avgMs": 96896,
+      "rateLimited": 8,
+      "avgMs": 84430,
       "picks": 0,
       "uniquePicks": 0
     }
   },
   "db": {
-    "inserted": 9,
-    "prepared": 9,
+    "inserted": 6,
+    "prepared": 6,
     "rejected": 0,
     "failures": [],
     "dryRun": false,
     "mode": "insert+update",
-    "created": 6,
+    "created": 3,
     "updated": 3
   },
   "progress": {
     "version": 1,
-    "updatedAt": "2026-11-29T13:05:56.931Z",
-    "activeSeries": "tt28698590",
+    "updatedAt": "2026-11-30T15:01:14.273Z",
+    "activeSeries": "tt13391432",
     "series": {
-      "tt32864316": {
-        "name": "Fate/Strange Fake",
-        "status": "complete",
-        "done": 14,
-        "total": 14,
-        "lastSeason": 2,
-        "lastEpisode": 1,
-        "nextSeason": null,
-        "nextEpisode": null,
-        "updatedAt": "2026-11-29T13:05:56.931Z",
-        "startedAt": "2026-10-02T21:50:16.853Z"
-      },
       "tt28698590": {
         "name": "Protection",
-        "status": "in-progress",
-        "done": 1,
+        "status": "complete",
+        "done": 6,
         "total": 6,
         "lastSeason": 1,
-        "lastEpisode": 1,
-        "nextSeason": 1,
-        "nextEpisode": 2,
-        "updatedAt": "2026-10-02T21:50:16.853Z",
+        "lastEpisode": 6,
+        "nextSeason": null,
+        "nextEpisode": null,
+        "updatedAt": "2026-11-30T15:01:14.273Z",
         "startedAt": "2026-10-02T21:50:16.853Z"
       },
       "tt13391432": {
@@ -2161,6 +1188,18 @@
         "nextSeason": 1,
         "nextEpisode": 2,
         "updatedAt": "2026-10-02T21:50:16.853Z",
+        "startedAt": "2026-10-02T21:50:16.853Z"
+      },
+      "tt32864316": {
+        "name": "Fate/Strange Fake",
+        "status": "complete",
+        "done": 14,
+        "total": 14,
+        "lastSeason": 2,
+        "lastEpisode": 1,
+        "nextSeason": null,
+        "nextEpisode": null,
+        "updatedAt": "2026-11-29T13:05:56.931Z",
         "startedAt": "2026-10-02T21:50:16.853Z"
       },
       "tt0108757": {
@@ -2729,5 +1768,5 @@
       }
     }
   },
-  "durationMs": 436941
+  "durationMs": 255982
 }
