@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T15:01:14.273Z",
-  "activeSeries": "tt13391432",
+  "updatedAt": "2026-12-01T22:21:48.895Z",
+  "activeSeries": "tt6853528",
   "series": {
-    "tt28698590": {
-      "name": "Protection",
+    "tt13391432": {
+      "name": "Whiskey on the Rocks",
       "status": "complete",
       "done": 6,
       "total": 6,
@@ -12,19 +12,7 @@
       "lastEpisode": 6,
       "nextSeason": null,
       "nextEpisode": null,
-      "updatedAt": "2026-11-30T15:01:14.273Z",
-      "startedAt": "2026-10-02T21:50:16.853Z"
-    },
-    "tt13391432": {
-      "name": "Whiskey on the Rocks",
-      "status": "in-progress",
-      "done": 1,
-      "total": 6,
-      "lastSeason": 1,
-      "lastEpisode": 1,
-      "nextSeason": 1,
-      "nextEpisode": 2,
-      "updatedAt": "2026-10-02T21:50:16.853Z",
+      "updatedAt": "2026-12-01T22:21:48.895Z",
       "startedAt": "2026-10-02T21:50:16.853Z"
     },
     "tt6853528": {
@@ -37,6 +25,18 @@
       "nextSeason": 1,
       "nextEpisode": 2,
       "updatedAt": "2026-10-02T21:50:16.853Z",
+      "startedAt": "2026-10-02T21:50:16.853Z"
+    },
+    "tt28698590": {
+      "name": "Protection",
+      "status": "complete",
+      "done": 6,
+      "total": 6,
+      "lastSeason": 1,
+      "lastEpisode": 6,
+      "nextSeason": null,
+      "nextEpisode": null,
+      "updatedAt": "2026-11-30T15:01:14.273Z",
       "startedAt": "2026-10-02T21:50:16.853Z"
     },
     "tt32864316": {
