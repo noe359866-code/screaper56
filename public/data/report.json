@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T22:17:31.951Z",
-  "finishedAt": "2026-12-01T22:21:48.898Z",
+  "generatedAt": "2026-12-03T03:29:09.447Z",
+  "finishedAt": "2026-12-03T03:33:23.916Z",
   "mode": "live",
   "repository": {
     "slug": "noe359866-code/screaper56",
@@ -171,14 +171,14 @@
   ],
   "fixture": false,
   "dryRunDb": false,
-  "total": 8,
+  "total": 5,
   "movies": 3,
-  "episodes": 5,
-  "totalStreams": 13,
-  "totalCandidates": 325,
+  "episodes": 2,
+  "totalStreams": 7,
+  "totalCandidates": 175,
   "picks": {
-    "es": 5,
-    "en": 8
+    "es": 2,
+    "en": 5
   },
   "missing": {
     "es": 3,
@@ -198,11 +198,11 @@
       "udp://tracker.torrent.eu.org:451/announce",
       "udp://open.demonii.com:1337/announce",
       "udp://open.tracker.cl:1337/announce",
-      "udp://exodus.desync.com:6969/announce",
       "udp://tracker.qu.ax:6969/announce",
       "udp://tracker-udp.gbitt.info:80/announce",
+      "udp://tracker.bittor.pw:1337/announce",
       "udp://tracker.corpscorp.online:80/announce",
-      "udp://tracker.bittor.pw:1337/announce"
+      "udp://tracker.theoks.net:6969/announce"
     ]
   },
   "meta": {
@@ -277,7 +277,7 @@
           "infoHash": "d4cf4d5d2e86157c805fb135705dd09a15a5adf7",
           "fileIdx": 7,
           "score": 6.56,
-          "magnetUrl": "magnet:?xt=urn:btih:d4cf4d5d2e86157c805fb135705dd09a15a5adf7&dn=Gekijouban%20Naruto%20Shippuuden%3A%20Hi%20no%20Ishi%20o%20Tsugu%20Mono&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:d4cf4d5d2e86157c805fb135705dd09a15a5adf7&dn=Gekijouban%20Naruto%20Shippuuden%3A%20Hi%20no%20Ishi%20o%20Tsugu%20Mono&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce"
         }
       ],
       "missing": [
@@ -362,7 +362,7 @@
           "infoHash": "5a27824f286810c0014246612077f70e38b37ce7",
           "fileIdx": 0,
           "score": 7.19,
-          "magnetUrl": "magnet:?xt=urn:btih:5a27824f286810c0014246612077f70e38b37ce7&dn=Bad%20Reputation%202018%201080p%20WEBRip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.gmi.gd%3A6969%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:5a27824f286810c0014246612077f70e38b37ce7&dn=Bad%20Reputation%202018%201080p%20WEBRip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
         }
       ],
       "missing": [
@@ -439,7 +439,7 @@
           "infoHash": "d3ecac4210000cd29097c8b8f63d12d99095c90c",
           "fileIdx": null,
           "score": 0.17,
-          "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.gmi.gd%3A6969%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
         }
       ],
       "missing": [
@@ -462,95 +462,97 @@
       ]
     },
     {
-      "id": "tt13391432:1:2",
-      "imdbId": "tt13391432",
+      "id": "tt6853528:1:2",
+      "imdbId": "tt6853528",
       "type": "series",
       "season": 1,
       "episode": 2,
-      "label": "Whiskey on the Rocks S01E02 – Hold the Border",
-      "name": "Whiskey on the Rocks",
-      "year": 2024,
+      "label": "Little Women S01E02 – Episode 2",
+      "name": "Little Women",
+      "year": 2017,
+      "imdbRating": "7.2",
       "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt13391432:1:2.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt13391432:1:2.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt13391432:1:2.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt13391432:1:2.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt13391432:1:2.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt13391432:1:2.json"
+        "peerflix": "https://peerflix.mov/stream/series/tt6853528:1:2.json",
+        "torrentsdb": "https://torrentsdb.com/stream/series/tt6853528:1:2.json",
+        "torrentio": "https://torrentio.strem.fun/stream/series/tt6853528:1:2.json",
+        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt6853528:1:2.json",
+        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt6853528:1:2.json"
       },
       "streamCount": 2,
-      "candidateCount": 45,
+      "candidateCount": 39,
       "picks": [
         {
           "pick": "es",
-          "name": "🇪🇸 Español 4K",
-          "title": "Whiskey on the Rocks [4k 2160p][Cap.102]",
-          "quality": "4K",
-          "seeders": 9,
-          "sizeBytes": 3210488053,
-          "sizeLabel": "3.0 GB",
+          "name": "🇪🇸 Español 720p",
+          "title": "Mujercitas - Temporada 1 [HDTV 720p][Cap.101_102][AC3 5.1 Español Castellano]",
+          "quality": "720p",
+          "seeders": 2,
+          "sizeBytes": 3296387399,
+          "sizeLabel": "3.1 GB",
           "audioLangs": [
             "es"
           ],
           "release": {
-            "source": null,
+            "source": "HDTV",
             "codec": null,
+            "hdr": [],
+            "audio": [
+              "AC3"
+            ],
+            "channels": "5.1"
+          },
+          "providers": [
+            "peerflix",
+            "torrentio"
+          ],
+          "providerNames": [
+            "Peerflix",
+            "Torrentio"
+          ],
+          "infoHash": "f565e1ccc5827bbfc2d8bd52dabe56eea6cb7b29",
+          "fileIdx": 2,
+          "score": 12.49,
+          "magnetUrl": "magnet:?xt=urn:btih:f565e1ccc5827bbfc2d8bd52dabe56eea6cb7b29&dn=Mujercitas%20-%20Temporada%201%20%5BHDTV%20720p%5D%5BCap.101_102%5D%5BAC3%205.1%20Espa%C3%B1ol%20Castellano%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce"
+        },
+        {
+          "pick": "en",
+          "name": "🇬🇧 Inglés 1080p",
+          "title": "Little Women (2017) - S01E02 - Episode 2 (1080p BluRay x265 RZeroX).mkv",
+          "quality": "1080p",
+          "seeders": 15,
+          "sizeBytes": 3006477107,
+          "sizeLabel": "2.8 GB",
+          "audioLangs": [
+            "en"
+          ],
+          "release": {
+            "source": "BluRay",
+            "codec": "HEVC",
             "hdr": [],
             "audio": [],
             "channels": null
           },
           "providers": [
-            "peerflix",
             "torrentio",
             "torrentclaw",
             "stremthru"
           ],
           "providerNames": [
-            "Peerflix",
             "Torrentio",
             "TorrentClaw",
             "StremThru Torz"
           ],
-          "infoHash": "000a87338972b8526c133502c4413c2cde3cf270",
-          "fileIdx": 0,
-          "score": 14.99,
-          "magnetUrl": "magnet:?xt=urn:btih:000a87338972b8526c133502c4413c2cde3cf270&dn=Whiskey%20on%20the%20Rocks%20%5B4k%202160p%5D%5BCap.102%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "Whiskey s ledem / Whiskey on the Rocks 1. serie (2024)[1080p] = CSFD 78%",
-          "quality": "1080p",
-          "seeders": 73,
-          "sizeBytes": 493428408,
-          "sizeLabel": "471 MB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": null,
-            "codec": null,
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "52df0ec707de4b394689f30da8e00101a560940c",
+          "infoHash": "290ef89f5f1be40736fb62d838d04c2ddb77aa74",
           "fileIdx": 1,
-          "score": 7.97,
-          "magnetUrl": "magnet:?xt=urn:btih:52df0ec707de4b394689f30da8e00101a560940c&dn=Whiskey%20s%20ledem%20%2F%20Whiskey%20on%20the%20Rocks%201.%20serie%20(2024)%5B1080p%5D%20%3D%20CSFD%2078%25&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
+          "score": 7.18,
+          "magnetUrl": "magnet:?xt=urn:btih:290ef89f5f1be40736fb62d838d04c2ddb77aa74&dn=Little%20Women%20(2017)%20-%20S01E02%20-%20Episode%202%20(1080p%20BluRay%20x265%20RZeroX).mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
         }
       ],
       "missing": [],
-      "bestSeeders": 73,
+      "bestSeeders": 15,
       "qualities": [
         "1080p",
-        "4K"
+        "720p"
       ],
       "languages": [
         "en",
@@ -560,8 +562,7 @@
         "peerflix",
         "stremthru",
         "torrentclaw",
-        "torrentio",
-        "torrentsdb"
+        "torrentio"
       ],
       "warnings": [],
       "errors": [
@@ -570,39 +571,43 @@
           "error": "HTTP 403"
         },
         {
+          "provider": "aniscraper",
+          "error": "timeout (12s)"
+        },
+        {
           "provider": "brazuca",
           "error": "HTTP 429"
         }
       ]
     },
     {
-      "id": "tt13391432:1:3",
-      "imdbId": "tt13391432",
+      "id": "tt6853528:1:3",
+      "imdbId": "tt6853528",
       "type": "series",
       "season": 1,
       "episode": 3,
-      "label": "Whiskey on the Rocks S01E03 – Quiet Diplomacy",
-      "name": "Whiskey on the Rocks",
-      "year": 2024,
+      "label": "Little Women S01E03 – Episode 3",
+      "name": "Little Women",
+      "year": 2017,
+      "imdbRating": "7.2",
       "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt13391432:1:3.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt13391432:1:3.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt13391432:1:3.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt13391432:1:3.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt13391432:1:3.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt13391432:1:3.json"
+        "peerflix": "https://peerflix.mov/stream/series/tt6853528:1:3.json",
+        "torrentsdb": "https://torrentsdb.com/stream/series/tt6853528:1:3.json",
+        "torrentio": "https://torrentio.strem.fun/stream/series/tt6853528:1:3.json",
+        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt6853528:1:3.json",
+        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt6853528:1:3.json"
       },
       "streamCount": 2,
-      "candidateCount": 45,
+      "candidateCount": 35,
       "picks": [
         {
           "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "Whiskey on the Rocks [HDTV 1080p][Cap.103]",
-          "quality": "1080p",
-          "seeders": 1,
-          "sizeBytes": 1148903751,
-          "sizeLabel": "1.1 GB",
+          "name": "🇪🇸 Español 720p",
+          "title": "Mujercitas - Temporada 1 [HDTV 720p][Cap.103][AC3 5.1 Castellano][www.AtomoHD.in]",
+          "quality": "720p",
+          "seeders": 0,
+          "sizeBytes": 1374389534,
+          "sizeLabel": "1.3 GB",
           "audioLangs": [
             "es"
           ],
@@ -610,378 +615,61 @@
             "source": "HDTV",
             "codec": null,
             "hdr": [],
-            "audio": [],
-            "channels": null
+            "audio": [
+              "AC3"
+            ],
+            "channels": "5.1"
           },
           "providers": [
-            "peerflix",
-            "torrentio"
+            "peerflix"
           ],
           "providerNames": [
-            "Peerflix",
-            "Torrentio"
+            "Peerflix"
           ],
-          "infoHash": "f6d24bf7efec05868ec2b9fb792abc34f723e5e2",
-          "fileIdx": 0,
-          "score": 13.72,
-          "magnetUrl": "magnet:?xt=urn:btih:f6d24bf7efec05868ec2b9fb792abc34f723e5e2&dn=Whiskey%20on%20the%20Rocks%20%5BHDTV%201080p%5D%5BCap.103%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "Whiskey s ledem / Whiskey on the Rocks 1. serie (2024)[1080p] = CSFD 78%",
-          "quality": "1080p",
-          "seeders": 73,
-          "sizeBytes": 446619976,
-          "sizeLabel": "426 MB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": null,
-            "codec": null,
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "52df0ec707de4b394689f30da8e00101a560940c",
+          "infoHash": "b3ca3d01cdab2e23cdba37a2e2753b9565c98327",
           "fileIdx": 2,
-          "score": 7.97,
-          "magnetUrl": "magnet:?xt=urn:btih:52df0ec707de4b394689f30da8e00101a560940c&dn=Whiskey%20s%20ledem%20%2F%20Whiskey%20on%20the%20Rocks%201.%20serie%20(2024)%5B1080p%5D%20%3D%20CSFD%2078%25&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 73,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "peerflix",
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt13391432:1:4",
-      "imdbId": "tt13391432",
-      "type": "series",
-      "season": 1,
-      "episode": 4,
-      "label": "Whiskey on the Rocks S01E04 – O Captain, My Captain",
-      "name": "Whiskey on the Rocks",
-      "year": 2024,
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt13391432:1:4.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt13391432:1:4.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt13391432:1:4.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt13391432:1:4.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt13391432:1:4.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt13391432:1:4.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 46,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "Whiskey on the Rocks [HDTV 1080p][Cap.104]",
-          "quality": "1080p",
-          "seeders": 3,
-          "sizeBytes": 1148903751,
-          "sizeLabel": "1.1 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "HDTV",
-            "codec": null,
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "peerflix",
-            "torrentio"
-          ],
-          "providerNames": [
-            "Peerflix",
-            "Torrentio"
-          ],
-          "infoHash": "d6ea6056936d2a2c768245bb00c1e2de0344086a",
-          "fileIdx": 0,
-          "score": 14.17,
-          "magnetUrl": "magnet:?xt=urn:btih:d6ea6056936d2a2c768245bb00c1e2de0344086a&dn=Whiskey%20on%20the%20Rocks%20%5BHDTV%201080p%5D%5BCap.104%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
+          "score": 8.77,
+          "magnetUrl": "magnet:?xt=urn:btih:b3ca3d01cdab2e23cdba37a2e2753b9565c98327&dn=Mujercitas%20-%20Temporada%201%20%5BHDTV%20720p%5D%5BCap.103%5D%5BAC3%205.1%20Castellano%5D%5Bwww.AtomoHD.in%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce"
         },
         {
           "pick": "en",
           "name": "🇬🇧 Inglés 1080p",
-          "title": "Whiskey s ledem / Whiskey on the Rocks 1. serie (2024)[1080p] = CSFD 78%",
+          "title": "Little Women (2017) - S01E03 - Episode 3 (1080p BluRay x265 RZeroX).mkv",
           "quality": "1080p",
-          "seeders": 73,
-          "sizeBytes": 439657431,
-          "sizeLabel": "419 MB",
+          "seeders": 15,
+          "sizeBytes": 3113851290,
+          "sizeLabel": "2.9 GB",
           "audioLangs": [
             "en"
           ],
           "release": {
-            "source": null,
-            "codec": null,
+            "source": "BluRay",
+            "codec": "HEVC",
             "hdr": [],
             "audio": [],
             "channels": null
           },
           "providers": [
-            "torrentsdb"
+            "torrentio",
+            "torrentclaw",
+            "stremthru"
           ],
           "providerNames": [
-            "TorrentsDB"
+            "Torrentio",
+            "TorrentClaw",
+            "StremThru Torz"
           ],
-          "infoHash": "52df0ec707de4b394689f30da8e00101a560940c",
-          "fileIdx": 3,
-          "score": 7.97,
-          "magnetUrl": "magnet:?xt=urn:btih:52df0ec707de4b394689f30da8e00101a560940c&dn=Whiskey%20s%20ledem%20%2F%20Whiskey%20on%20the%20Rocks%201.%20serie%20(2024)%5B1080p%5D%20%3D%20CSFD%2078%25&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
+          "infoHash": "290ef89f5f1be40736fb62d838d04c2ddb77aa74",
+          "fileIdx": 2,
+          "score": 7.18,
+          "magnetUrl": "magnet:?xt=urn:btih:290ef89f5f1be40736fb62d838d04c2ddb77aa74&dn=Little%20Women%20(2017)%20-%20S01E03%20-%20Episode%203%20(1080p%20BluRay%20x265%20RZeroX).mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
         }
       ],
       "missing": [],
-      "bestSeeders": 73,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "peerflix",
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt13391432:1:5",
-      "imdbId": "tt13391432",
-      "type": "series",
-      "season": 1,
-      "episode": 5,
-      "label": "Whiskey on the Rocks S01E05 – The Cold War",
-      "name": "Whiskey on the Rocks",
-      "year": 2024,
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt13391432:1:5.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt13391432:1:5.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt13391432:1:5.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt13391432:1:5.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt13391432:1:5.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt13391432:1:5.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 44,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 1080p",
-          "title": "Whiskey on the Rocks [HDTV 1080p][Cap.105]",
-          "quality": "1080p",
-          "seeders": 1,
-          "sizeBytes": 1245540515,
-          "sizeLabel": "1.2 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "HDTV",
-            "codec": null,
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "peerflix",
-            "torrentio"
-          ],
-          "providerNames": [
-            "Peerflix",
-            "Torrentio"
-          ],
-          "infoHash": "1a9358392ceab2caa53811a38c0dd90a39be5e21",
-          "fileIdx": 0,
-          "score": 13.72,
-          "magnetUrl": "magnet:?xt=urn:btih:1a9358392ceab2caa53811a38c0dd90a39be5e21&dn=Whiskey%20on%20the%20Rocks%20%5BHDTV%201080p%5D%5BCap.105%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "Whiskey s ledem / Whiskey on the Rocks 1. serie (2024)[1080p] = CSFD 78%",
-          "quality": "1080p",
-          "seeders": 73,
-          "sizeBytes": 504847401,
-          "sizeLabel": "481 MB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": null,
-            "codec": null,
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "52df0ec707de4b394689f30da8e00101a560940c",
-          "fileIdx": 4,
-          "score": 7.97,
-          "magnetUrl": "magnet:?xt=urn:btih:52df0ec707de4b394689f30da8e00101a560940c&dn=Whiskey%20s%20ledem%20%2F%20Whiskey%20on%20the%20Rocks%201.%20serie%20(2024)%5B1080p%5D%20%3D%20CSFD%2078%25&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 73,
-      "qualities": [
-        "1080p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "peerflix",
-        "torrentio",
-        "torrentsdb"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt13391432:1:6",
-      "imdbId": "tt13391432",
-      "type": "series",
-      "season": 1,
-      "episode": 6,
-      "label": "Whiskey on the Rocks S01E06 – Home Sweet Home",
-      "name": "Whiskey on the Rocks",
-      "year": 2024,
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt13391432:1:6.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt13391432:1:6.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt13391432:1:6.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt13391432:1:6.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/series/tt13391432:1:6.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt13391432:1:6.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 44,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 4K",
-          "title": "Whiskey on the Rocks [4k 2160p][Cap.106]",
-          "quality": "4K",
-          "seeders": 2,
-          "sizeBytes": 3231962890,
-          "sizeLabel": "3.0 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": null,
-            "codec": null,
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "peerflix",
-            "torrentio"
-          ],
-          "providerNames": [
-            "Peerflix",
-            "Torrentio"
-          ],
-          "infoHash": "4034d9a7e9869157c711be6638e6cd904af0f129",
-          "fileIdx": 0,
-          "score": 14.21,
-          "magnetUrl": "magnet:?xt=urn:btih:4034d9a7e9869157c711be6638e6cd904af0f129&dn=Whiskey%20on%20the%20Rocks%20%5B4k%202160p%5D%5BCap.106%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "Whiskey s ledem / Whiskey on the Rocks 1. serie (2024)[1080p] = CSFD 78%",
-          "quality": "1080p",
-          "seeders": 73,
-          "sizeBytes": 523050680,
-          "sizeLabel": "499 MB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": null,
-            "codec": null,
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "torrentsdb"
-          ],
-          "providerNames": [
-            "TorrentsDB"
-          ],
-          "infoHash": "52df0ec707de4b394689f30da8e00101a560940c",
-          "fileIdx": 5,
-          "score": 7.97,
-          "magnetUrl": "magnet:?xt=urn:btih:52df0ec707de4b394689f30da8e00101a560940c&dn=Whiskey%20s%20ledem%20%2F%20Whiskey%20on%20the%20Rocks%201.%20serie%20(2024)%5B1080p%5D%20%3D%20CSFD%2078%25&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 73,
+      "bestSeeders": 15,
       "qualities": [
         "1080p",
-        "4K"
+        "720p"
       ],
       "languages": [
         "en",
@@ -989,14 +677,19 @@
       ],
       "providers": [
         "peerflix",
-        "torrentio",
-        "torrentsdb"
+        "stremthru",
+        "torrentclaw",
+        "torrentio"
       ],
       "warnings": [],
       "errors": [
         {
           "provider": "ytztvio",
           "error": "HTTP 403"
+        },
+        {
+          "provider": "aniscraper",
+          "error": "timeout (12s)"
         },
         {
           "provider": "brazuca",
@@ -1028,171 +721,159 @@
       "error": "HTTP 429"
     },
     {
-      "id": "tt13391432:1:2",
+      "id": "tt6853528:1:2",
       "provider": "ytztvio",
-      "label": "Whiskey on the Rocks S01E02 – Hold the Border",
+      "label": "Little Women S01E02 – Episode 2",
       "error": "HTTP 403"
     },
     {
-      "id": "tt13391432:1:2",
+      "id": "tt6853528:1:2",
+      "provider": "aniscraper",
+      "label": "Little Women S01E02 – Episode 2",
+      "error": "timeout (12s)"
+    },
+    {
+      "id": "tt6853528:1:2",
       "provider": "brazuca",
-      "label": "Whiskey on the Rocks S01E02 – Hold the Border",
+      "label": "Little Women S01E02 – Episode 2",
       "error": "HTTP 429"
     },
     {
-      "id": "tt13391432:1:3",
+      "id": "tt6853528:1:3",
       "provider": "ytztvio",
-      "label": "Whiskey on the Rocks S01E03 – Quiet Diplomacy",
+      "label": "Little Women S01E03 – Episode 3",
       "error": "HTTP 403"
     },
     {
-      "id": "tt13391432:1:3",
+      "id": "tt6853528:1:3",
+      "provider": "aniscraper",
+      "label": "Little Women S01E03 – Episode 3",
+      "error": "timeout (12s)"
+    },
+    {
+      "id": "tt6853528:1:3",
       "provider": "brazuca",
-      "label": "Whiskey on the Rocks S01E03 – Quiet Diplomacy",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt13391432:1:4",
-      "provider": "ytztvio",
-      "label": "Whiskey on the Rocks S01E04 – O Captain, My Captain",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "tt13391432:1:4",
-      "provider": "brazuca",
-      "label": "Whiskey on the Rocks S01E04 – O Captain, My Captain",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt13391432:1:5",
-      "provider": "ytztvio",
-      "label": "Whiskey on the Rocks S01E05 – The Cold War",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "tt13391432:1:5",
-      "provider": "brazuca",
-      "label": "Whiskey on the Rocks S01E05 – The Cold War",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt13391432:1:6",
-      "provider": "ytztvio",
-      "label": "Whiskey on the Rocks S01E06 – Home Sweet Home",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "tt13391432:1:6",
-      "provider": "brazuca",
-      "label": "Whiskey on the Rocks S01E06 – Home Sweet Home",
+      "label": "Little Women S01E03 – Episode 3",
       "error": "HTTP 429"
     }
   ],
   "perProviderStats": {
     "peerflix": {
-      "requests": 8,
-      "ok": 8,
-      "errors": 0,
-      "skipped": 0,
-      "streams": 20,
-      "rateLimited": 0,
-      "avgMs": 245,
-      "picks": 5,
-      "uniquePicks": 0
-    },
-    "torrentsdb": {
-      "requests": 8,
-      "ok": 8,
-      "errors": 0,
-      "skipped": 0,
-      "streams": 47,
-      "rateLimited": 0,
-      "avgMs": 221,
-      "picks": 7,
-      "uniquePicks": 6
-    },
-    "torrentio": {
-      "requests": 8,
-      "ok": 8,
-      "errors": 0,
-      "skipped": 0,
-      "streams": 196,
-      "rateLimited": 0,
-      "avgMs": 317,
-      "picks": 6,
-      "uniquePicks": 0
-    },
-    "ytztvio": {
-      "requests": 8,
-      "ok": 3,
-      "errors": 5,
-      "skipped": 0,
-      "streams": 4,
-      "rateLimited": 0,
-      "avgMs": 13289,
-      "picks": 1,
-      "uniquePicks": 0
-    },
-    "torrentclaw": {
-      "requests": 8,
-      "ok": 8,
-      "errors": 0,
-      "skipped": 0,
-      "streams": 107,
-      "rateLimited": 0,
-      "avgMs": 478,
-      "picks": 3,
-      "uniquePicks": 1
-    },
-    "aniscraper": {
-      "requests": 8,
-      "ok": 8,
+      "requests": 5,
+      "ok": 5,
       "errors": 0,
       "skipped": 0,
       "streams": 8,
       "rateLimited": 0,
-      "avgMs": 1889,
+      "avgMs": 366,
+      "picks": 2,
+      "uniquePicks": 1
+    },
+    "torrentsdb": {
+      "requests": 5,
+      "ok": 5,
+      "errors": 0,
+      "skipped": 0,
+      "streams": 27,
+      "rateLimited": 0,
+      "avgMs": 287,
+      "picks": 2,
+      "uniquePicks": 1
+    },
+    "torrentio": {
+      "requests": 5,
+      "ok": 5,
+      "errors": 0,
+      "skipped": 0,
+      "streams": 136,
+      "rateLimited": 0,
+      "avgMs": 338,
+      "picks": 4,
+      "uniquePicks": 0
+    },
+    "ytztvio": {
+      "requests": 5,
+      "ok": 3,
+      "errors": 2,
+      "skipped": 0,
+      "streams": 4,
+      "rateLimited": 0,
+      "avgMs": 9038,
+      "picks": 1,
+      "uniquePicks": 0
+    },
+    "torrentclaw": {
+      "requests": 5,
+      "ok": 5,
+      "errors": 0,
+      "skipped": 0,
+      "streams": 62,
+      "rateLimited": 0,
+      "avgMs": 470,
+      "picks": 4,
+      "uniquePicks": 1
+    },
+    "aniscraper": {
+      "requests": 5,
+      "ok": 3,
+      "errors": 2,
+      "skipped": 0,
+      "streams": 8,
+      "rateLimited": 0,
+      "avgMs": 17768,
       "picks": 0,
       "uniquePicks": 0
     },
     "stremthru": {
-      "requests": 8,
-      "ok": 8,
+      "requests": 5,
+      "ok": 5,
       "errors": 0,
       "skipped": 0,
-      "streams": 157,
+      "streams": 29,
       "rateLimited": 0,
-      "avgMs": 195,
-      "picks": 2,
+      "avgMs": 283,
+      "picks": 3,
       "uniquePicks": 0
     },
     "brazuca": {
-      "requests": 8,
+      "requests": 5,
       "ok": 0,
-      "errors": 8,
+      "errors": 5,
       "skipped": 0,
       "streams": 0,
-      "rateLimited": 8,
-      "avgMs": 84614,
+      "rateLimited": 5,
+      "avgMs": 62289,
       "picks": 0,
       "uniquePicks": 0
     }
   },
   "db": {
-    "inserted": 9,
-    "prepared": 9,
+    "inserted": 6,
+    "prepared": 6,
     "rejected": 0,
     "failures": [],
     "dryRun": false,
     "mode": "insert+update",
-    "created": 7,
-    "updated": 2
+    "created": 2,
+    "updated": 4
   },
   "progress": {
     "version": 1,
-    "updatedAt": "2026-12-01T22:21:48.895Z",
-    "activeSeries": "tt6853528",
+    "updatedAt": "2026-12-03T03:33:23.915Z",
+    "activeSeries": null,
     "series": {
+      "tt6853528": {
+        "name": "Little Women",
+        "status": "complete",
+        "done": 3,
+        "total": 3,
+        "lastSeason": 1,
+        "lastEpisode": 3,
+        "nextSeason": null,
+        "nextEpisode": null,
+        "updatedAt": "2026-12-03T03:33:23.915Z",
+        "startedAt": "2026-10-02T21:50:16.853Z"
+      },
       "tt13391432": {
         "name": "Whiskey on the Rocks",
         "status": "complete",
@@ -1203,18 +884,6 @@
         "nextSeason": null,
         "nextEpisode": null,
         "updatedAt": "2026-12-01T22:21:48.895Z",
-        "startedAt": "2026-10-02T21:50:16.853Z"
-      },
-      "tt6853528": {
-        "name": "Little Women",
-        "status": "in-progress",
-        "done": 1,
-        "total": 3,
-        "lastSeason": 1,
-        "lastEpisode": 1,
-        "nextSeason": 1,
-        "nextEpisode": 2,
-        "updatedAt": "2026-10-02T21:50:16.853Z",
         "startedAt": "2026-10-02T21:50:16.853Z"
       },
       "tt28698590": {
@@ -1807,5 +1476,5 @@
       }
     }
   },
-  "durationMs": 256947
+  "durationMs": 254469
 }

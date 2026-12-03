@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T22:21:48.895Z",
-  "activeSeries": "tt6853528",
+  "updatedAt": "2026-12-03T03:33:23.915Z",
+  "activeSeries": null,
   "series": {
+    "tt6853528": {
+      "name": "Little Women",
+      "status": "complete",
+      "done": 3,
+      "total": 3,
+      "lastSeason": 1,
+      "lastEpisode": 3,
+      "nextSeason": null,
+      "nextEpisode": null,
+      "updatedAt": "2026-12-03T03:33:23.915Z",
+      "startedAt": "2026-10-02T21:50:16.853Z"
+    },
     "tt13391432": {
       "name": "Whiskey on the Rocks",
       "status": "complete",
@@ -13,18 +25,6 @@
       "nextSeason": null,
       "nextEpisode": null,
       "updatedAt": "2026-12-01T22:21:48.895Z",
-      "startedAt": "2026-10-02T21:50:16.853Z"
-    },
-    "tt6853528": {
-      "name": "Little Women",
-      "status": "in-progress",
-      "done": 1,
-      "total": 3,
-      "lastSeason": 1,
-      "lastEpisode": 1,
-      "nextSeason": 1,
-      "nextEpisode": 2,
-      "updatedAt": "2026-10-02T21:50:16.853Z",
       "startedAt": "2026-10-02T21:50:16.853Z"
     },
     "tt28698590": {
