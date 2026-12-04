@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T03:29:09.447Z",
-  "finishedAt": "2026-12-03T03:33:23.916Z",
+  "generatedAt": "2026-12-04T04:59:47.564Z",
+  "finishedAt": "2026-12-04T05:01:01.734Z",
   "mode": "live",
   "repository": {
     "slug": "noe359866-code/screaper56",
@@ -171,14 +171,14 @@
   ],
   "fixture": false,
   "dryRunDb": false,
-  "total": 5,
+  "total": 3,
   "movies": 3,
-  "episodes": 2,
-  "totalStreams": 7,
-  "totalCandidates": 175,
+  "episodes": 0,
+  "totalStreams": 3,
+  "totalCandidates": 101,
   "picks": {
-    "es": 2,
-    "en": 5
+    "es": 0,
+    "en": 3
   },
   "missing": {
     "es": 3,
@@ -198,11 +198,11 @@
       "udp://tracker.torrent.eu.org:451/announce",
       "udp://open.demonii.com:1337/announce",
       "udp://open.tracker.cl:1337/announce",
+      "udp://exodus.desync.com:6969/announce",
       "udp://tracker.qu.ax:6969/announce",
       "udp://tracker-udp.gbitt.info:80/announce",
       "udp://tracker.bittor.pw:1337/announce",
-      "udp://tracker.corpscorp.online:80/announce",
-      "udp://tracker.theoks.net:6969/announce"
+      "udp://tracker.startwork.cv:1337/announce"
     ]
   },
   "meta": {
@@ -277,7 +277,7 @@
           "infoHash": "d4cf4d5d2e86157c805fb135705dd09a15a5adf7",
           "fileIdx": 7,
           "score": 6.56,
-          "magnetUrl": "magnet:?xt=urn:btih:d4cf4d5d2e86157c805fb135705dd09a15a5adf7&dn=Gekijouban%20Naruto%20Shippuuden%3A%20Hi%20no%20Ishi%20o%20Tsugu%20Mono&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:d4cf4d5d2e86157c805fb135705dd09a15a5adf7&dn=Gekijouban%20Naruto%20Shippuuden%3A%20Hi%20no%20Ishi%20o%20Tsugu%20Mono&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.startwork.cv%3A1337%2Fannounce"
         }
       ],
       "missing": [
@@ -460,246 +460,11 @@
           "error": "HTTP 429"
         }
       ]
-    },
-    {
-      "id": "tt6853528:1:2",
-      "imdbId": "tt6853528",
-      "type": "series",
-      "season": 1,
-      "episode": 2,
-      "label": "Little Women S01E02 – Episode 2",
-      "name": "Little Women",
-      "year": 2017,
-      "imdbRating": "7.2",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt6853528:1:2.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt6853528:1:2.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt6853528:1:2.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt6853528:1:2.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt6853528:1:2.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 39,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 720p",
-          "title": "Mujercitas - Temporada 1 [HDTV 720p][Cap.101_102][AC3 5.1 Español Castellano]",
-          "quality": "720p",
-          "seeders": 2,
-          "sizeBytes": 3296387399,
-          "sizeLabel": "3.1 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "HDTV",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AC3"
-            ],
-            "channels": "5.1"
-          },
-          "providers": [
-            "peerflix",
-            "torrentio"
-          ],
-          "providerNames": [
-            "Peerflix",
-            "Torrentio"
-          ],
-          "infoHash": "f565e1ccc5827bbfc2d8bd52dabe56eea6cb7b29",
-          "fileIdx": 2,
-          "score": 12.49,
-          "magnetUrl": "magnet:?xt=urn:btih:f565e1ccc5827bbfc2d8bd52dabe56eea6cb7b29&dn=Mujercitas%20-%20Temporada%201%20%5BHDTV%20720p%5D%5BCap.101_102%5D%5BAC3%205.1%20Espa%C3%B1ol%20Castellano%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "Little Women (2017) - S01E02 - Episode 2 (1080p BluRay x265 RZeroX).mkv",
-          "quality": "1080p",
-          "seeders": 15,
-          "sizeBytes": 3006477107,
-          "sizeLabel": "2.8 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "torrentio",
-            "torrentclaw",
-            "stremthru"
-          ],
-          "providerNames": [
-            "Torrentio",
-            "TorrentClaw",
-            "StremThru Torz"
-          ],
-          "infoHash": "290ef89f5f1be40736fb62d838d04c2ddb77aa74",
-          "fileIdx": 1,
-          "score": 7.18,
-          "magnetUrl": "magnet:?xt=urn:btih:290ef89f5f1be40736fb62d838d04c2ddb77aa74&dn=Little%20Women%20(2017)%20-%20S01E02%20-%20Episode%202%20(1080p%20BluRay%20x265%20RZeroX).mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 15,
-      "qualities": [
-        "1080p",
-        "720p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "peerflix",
-        "stremthru",
-        "torrentclaw",
-        "torrentio"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "aniscraper",
-          "error": "timeout (12s)"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    {
-      "id": "tt6853528:1:3",
-      "imdbId": "tt6853528",
-      "type": "series",
-      "season": 1,
-      "episode": 3,
-      "label": "Little Women S01E03 – Episode 3",
-      "name": "Little Women",
-      "year": 2017,
-      "imdbRating": "7.2",
-      "providerUrls": {
-        "peerflix": "https://peerflix.mov/stream/series/tt6853528:1:3.json",
-        "torrentsdb": "https://torrentsdb.com/stream/series/tt6853528:1:3.json",
-        "torrentio": "https://torrentio.strem.fun/stream/series/tt6853528:1:3.json",
-        "torrentclaw": "https://torrentclaw.com/api/stremio/stream/series/tt6853528:1:3.json",
-        "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/series/tt6853528:1:3.json"
-      },
-      "streamCount": 2,
-      "candidateCount": 35,
-      "picks": [
-        {
-          "pick": "es",
-          "name": "🇪🇸 Español 720p",
-          "title": "Mujercitas - Temporada 1 [HDTV 720p][Cap.103][AC3 5.1 Castellano][www.AtomoHD.in]",
-          "quality": "720p",
-          "seeders": 0,
-          "sizeBytes": 1374389534,
-          "sizeLabel": "1.3 GB",
-          "audioLangs": [
-            "es"
-          ],
-          "release": {
-            "source": "HDTV",
-            "codec": null,
-            "hdr": [],
-            "audio": [
-              "AC3"
-            ],
-            "channels": "5.1"
-          },
-          "providers": [
-            "peerflix"
-          ],
-          "providerNames": [
-            "Peerflix"
-          ],
-          "infoHash": "b3ca3d01cdab2e23cdba37a2e2753b9565c98327",
-          "fileIdx": 2,
-          "score": 8.77,
-          "magnetUrl": "magnet:?xt=urn:btih:b3ca3d01cdab2e23cdba37a2e2753b9565c98327&dn=Mujercitas%20-%20Temporada%201%20%5BHDTV%20720p%5D%5BCap.103%5D%5BAC3%205.1%20Castellano%5D%5Bwww.AtomoHD.in%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce"
-        },
-        {
-          "pick": "en",
-          "name": "🇬🇧 Inglés 1080p",
-          "title": "Little Women (2017) - S01E03 - Episode 3 (1080p BluRay x265 RZeroX).mkv",
-          "quality": "1080p",
-          "seeders": 15,
-          "sizeBytes": 3113851290,
-          "sizeLabel": "2.9 GB",
-          "audioLangs": [
-            "en"
-          ],
-          "release": {
-            "source": "BluRay",
-            "codec": "HEVC",
-            "hdr": [],
-            "audio": [],
-            "channels": null
-          },
-          "providers": [
-            "torrentio",
-            "torrentclaw",
-            "stremthru"
-          ],
-          "providerNames": [
-            "Torrentio",
-            "TorrentClaw",
-            "StremThru Torz"
-          ],
-          "infoHash": "290ef89f5f1be40736fb62d838d04c2ddb77aa74",
-          "fileIdx": 2,
-          "score": 7.18,
-          "magnetUrl": "magnet:?xt=urn:btih:290ef89f5f1be40736fb62d838d04c2ddb77aa74&dn=Little%20Women%20(2017)%20-%20S01E03%20-%20Episode%203%20(1080p%20BluRay%20x265%20RZeroX).mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce"
-        }
-      ],
-      "missing": [],
-      "bestSeeders": 15,
-      "qualities": [
-        "1080p",
-        "720p"
-      ],
-      "languages": [
-        "en",
-        "es"
-      ],
-      "providers": [
-        "peerflix",
-        "stremthru",
-        "torrentclaw",
-        "torrentio"
-      ],
-      "warnings": [],
-      "errors": [
-        {
-          "provider": "ytztvio",
-          "error": "HTTP 403"
-        },
-        {
-          "provider": "aniscraper",
-          "error": "timeout (12s)"
-        },
-        {
-          "provider": "brazuca",
-          "error": "HTTP 429"
-        }
-      ]
     }
   ],
   "warnings": [
-    "tt1999167: la etiqueta “Naruto Shippuden the Movie: Blood Prison (2011)” no cuadra: en IMDb es “Naruto Shippuden the Movie: Blood Prison (2014)”."
+    "tt1999167: la etiqueta “Naruto Shippuden the Movie: Blood Prison (2011)” no cuadra: en IMDb es “Naruto Shippuden the Movie: Blood Prison (2014)”.",
+    "tt0094517 (“Mystery Science Theater 3000”) ya tiene todos sus episodios emitidos ingeridos: no queda nada por consultar."
   ],
   "errors": [
     {
@@ -719,147 +484,111 @@
       "provider": "brazuca",
       "label": "Full Metal Yakuza (1997)",
       "error": "HTTP 429"
-    },
-    {
-      "id": "tt6853528:1:2",
-      "provider": "ytztvio",
-      "label": "Little Women S01E02 – Episode 2",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "tt6853528:1:2",
-      "provider": "aniscraper",
-      "label": "Little Women S01E02 – Episode 2",
-      "error": "timeout (12s)"
-    },
-    {
-      "id": "tt6853528:1:2",
-      "provider": "brazuca",
-      "label": "Little Women S01E02 – Episode 2",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "tt6853528:1:3",
-      "provider": "ytztvio",
-      "label": "Little Women S01E03 – Episode 3",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "tt6853528:1:3",
-      "provider": "aniscraper",
-      "label": "Little Women S01E03 – Episode 3",
-      "error": "timeout (12s)"
-    },
-    {
-      "id": "tt6853528:1:3",
-      "provider": "brazuca",
-      "label": "Little Women S01E03 – Episode 3",
-      "error": "HTTP 429"
     }
   ],
   "perProviderStats": {
     "peerflix": {
-      "requests": 5,
-      "ok": 5,
+      "requests": 3,
+      "ok": 3,
       "errors": 0,
       "skipped": 0,
-      "streams": 8,
+      "streams": 0,
       "rateLimited": 0,
-      "avgMs": 366,
-      "picks": 2,
-      "uniquePicks": 1
+      "avgMs": 570,
+      "picks": 0,
+      "uniquePicks": 0
     },
     "torrentsdb": {
-      "requests": 5,
-      "ok": 5,
+      "requests": 3,
+      "ok": 3,
       "errors": 0,
       "skipped": 0,
-      "streams": 27,
+      "streams": 19,
       "rateLimited": 0,
-      "avgMs": 287,
+      "avgMs": 293,
       "picks": 2,
       "uniquePicks": 1
     },
     "torrentio": {
-      "requests": 5,
-      "ok": 5,
+      "requests": 3,
+      "ok": 3,
       "errors": 0,
       "skipped": 0,
-      "streams": 136,
+      "streams": 83,
       "rateLimited": 0,
-      "avgMs": 338,
-      "picks": 4,
+      "avgMs": 423,
+      "picks": 1,
       "uniquePicks": 0
     },
     "ytztvio": {
-      "requests": 5,
+      "requests": 3,
       "ok": 3,
-      "errors": 2,
+      "errors": 0,
       "skipped": 0,
       "streams": 4,
       "rateLimited": 0,
-      "avgMs": 9038,
+      "avgMs": 823,
       "picks": 1,
       "uniquePicks": 0
     },
     "torrentclaw": {
-      "requests": 5,
-      "ok": 5,
+      "requests": 3,
+      "ok": 3,
       "errors": 0,
       "skipped": 0,
-      "streams": 62,
+      "streams": 32,
       "rateLimited": 0,
-      "avgMs": 470,
-      "picks": 4,
+      "avgMs": 565,
+      "picks": 2,
       "uniquePicks": 1
     },
     "aniscraper": {
-      "requests": 5,
+      "requests": 3,
       "ok": 3,
-      "errors": 2,
+      "errors": 0,
       "skipped": 0,
       "streams": 8,
       "rateLimited": 0,
-      "avgMs": 17768,
+      "avgMs": 4053,
       "picks": 0,
       "uniquePicks": 0
     },
     "stremthru": {
-      "requests": 5,
-      "ok": 5,
+      "requests": 3,
+      "ok": 3,
       "errors": 0,
       "skipped": 0,
-      "streams": 29,
+      "streams": 14,
       "rateLimited": 0,
-      "avgMs": 283,
-      "picks": 3,
+      "avgMs": 449,
+      "picks": 1,
       "uniquePicks": 0
     },
     "brazuca": {
-      "requests": 5,
+      "requests": 3,
       "ok": 0,
-      "errors": 5,
+      "errors": 3,
       "skipped": 0,
       "streams": 0,
-      "rateLimited": 5,
-      "avgMs": 62289,
+      "rateLimited": 3,
+      "avgMs": 23520,
       "picks": 0,
       "uniquePicks": 0
     }
   },
   "db": {
-    "inserted": 6,
-    "prepared": 6,
+    "inserted": 3,
+    "prepared": 3,
     "rejected": 0,
     "failures": [],
     "dryRun": false,
     "mode": "insert+update",
-    "created": 2,
-    "updated": 4
+    "created": 1,
+    "updated": 2
   },
   "progress": {
     "version": 1,
-    "updatedAt": "2026-12-03T03:33:23.915Z",
+    "updatedAt": "2026-12-04T05:01:01.732Z",
     "activeSeries": null,
     "series": {
       "tt6853528": {
@@ -1327,7 +1056,7 @@
         "lastEpisode": 13,
         "nextSeason": null,
         "nextEpisode": null,
-        "updatedAt": "2026-10-06T04:13:39.279Z",
+        "updatedAt": "2026-12-04T05:01:01.732Z",
         "startedAt": "2026-10-02T20:55:39.954Z"
       },
       "tt0098740": {
@@ -1461,20 +1190,8 @@
         "nextEpisode": null,
         "updatedAt": "2026-10-02T21:50:16.853Z",
         "startedAt": "2026-10-02T20:55:39.954Z"
-      },
-      "tt0079844": {
-        "name": "Salem's Lot",
-        "status": "complete",
-        "done": 2,
-        "total": 2,
-        "lastSeason": 1,
-        "lastEpisode": 2,
-        "nextSeason": null,
-        "nextEpisode": null,
-        "updatedAt": "2026-10-02T21:34:09.794Z",
-        "startedAt": "2026-10-02T20:55:39.954Z"
       }
     }
   },
-  "durationMs": 254469
+  "durationMs": 74170
 }
