@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T12:58:48.599Z",
-  "finishedAt": "2026-12-05T13:00:03.492Z",
+  "generatedAt": "2026-12-06T12:55:53.048Z",
+  "finishedAt": "2026-12-06T12:57:07.538Z",
   "mode": "live",
   "repository": {
     "slug": "noe359866-code/screaper56",
@@ -175,7 +175,7 @@
   "movies": 3,
   "episodes": 0,
   "totalStreams": 3,
-  "totalCandidates": 102,
+  "totalCandidates": 101,
   "picks": {
     "es": 0,
     "en": 3
@@ -198,11 +198,11 @@
       "udp://tracker.torrent.eu.org:451/announce",
       "udp://open.demonii.com:1337/announce",
       "udp://open.tracker.cl:1337/announce",
-      "udp://exodus.desync.com:6969/announce",
       "udp://tracker.qu.ax:6969/announce",
       "udp://tracker-udp.gbitt.info:80/announce",
       "udp://tracker.corpscorp.online:80/announce",
-      "udp://tracker.bittor.pw:1337/announce"
+      "udp://tracker.bittor.pw:1337/announce",
+      "udp://tracker.startwork.cv:1337/announce"
     ]
   },
   "meta": {
@@ -277,7 +277,7 @@
           "infoHash": "d4cf4d5d2e86157c805fb135705dd09a15a5adf7",
           "fileIdx": 7,
           "score": 6.56,
-          "magnetUrl": "magnet:?xt=urn:btih:d4cf4d5d2e86157c805fb135705dd09a15a5adf7&dn=Gekijouban%20Naruto%20Shippuuden%3A%20Hi%20no%20Ishi%20o%20Tsugu%20Mono&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:d4cf4d5d2e86157c805fb135705dd09a15a5adf7&dn=Gekijouban%20Naruto%20Shippuuden%3A%20Hi%20no%20Ishi%20o%20Tsugu%20Mono&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.startwork.cv%3A1337%2Fannounce"
         }
       ],
       "missing": [
@@ -323,7 +323,7 @@
         "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/movie/tt7525514.json"
       },
       "streamCount": 1,
-      "candidateCount": 19,
+      "candidateCount": 18,
       "picks": [
         {
           "pick": "en",
@@ -362,7 +362,7 @@
           "infoHash": "5a27824f286810c0014246612077f70e38b37ce7",
           "fileIdx": 0,
           "score": 7.19,
-          "magnetUrl": "magnet:?xt=urn:btih:5a27824f286810c0014246612077f70e38b37ce7&dn=Bad%20Reputation%202018%201080p%20WEBRip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:5a27824f286810c0014246612077f70e38b37ce7&dn=Bad%20Reputation%202018%201080p%20WEBRip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.gmi.gd%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce"
         }
       ],
       "missing": [
@@ -439,7 +439,7 @@
           "infoHash": "d3ecac4210000cd29097c8b8f63d12d99095c90c",
           "fileIdx": null,
           "score": 0.17,
-          "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.gmi.gd%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce"
         }
       ],
       "missing": [
@@ -494,7 +494,7 @@
       "skipped": 0,
       "streams": 0,
       "rateLimited": 0,
-      "avgMs": 298,
+      "avgMs": 308,
       "picks": 0,
       "uniquePicks": 0
     },
@@ -505,7 +505,7 @@
       "skipped": 0,
       "streams": 19,
       "rateLimited": 0,
-      "avgMs": 371,
+      "avgMs": 288,
       "picks": 2,
       "uniquePicks": 1
     },
@@ -516,7 +516,7 @@
       "skipped": 0,
       "streams": 83,
       "rateLimited": 0,
-      "avgMs": 378,
+      "avgMs": 339,
       "picks": 1,
       "uniquePicks": 0
     },
@@ -527,7 +527,7 @@
       "skipped": 0,
       "streams": 4,
       "rateLimited": 0,
-      "avgMs": 1041,
+      "avgMs": 955,
       "picks": 1,
       "uniquePicks": 0
     },
@@ -538,7 +538,7 @@
       "skipped": 0,
       "streams": 32,
       "rateLimited": 0,
-      "avgMs": 543,
+      "avgMs": 460,
       "picks": 2,
       "uniquePicks": 1
     },
@@ -549,7 +549,7 @@
       "skipped": 0,
       "streams": 8,
       "rateLimited": 0,
-      "avgMs": 8109,
+      "avgMs": 7872,
       "picks": 0,
       "uniquePicks": 0
     },
@@ -560,7 +560,7 @@
       "skipped": 0,
       "streams": 14,
       "rateLimited": 0,
-      "avgMs": 398,
+      "avgMs": 225,
       "picks": 1,
       "uniquePicks": 0
     },
@@ -571,7 +571,7 @@
       "skipped": 0,
       "streams": 0,
       "rateLimited": 3,
-      "avgMs": 23719,
+      "avgMs": 23717,
       "picks": 0,
       "uniquePicks": 0
     }
@@ -588,7 +588,7 @@
   },
   "progress": {
     "version": 1,
-    "updatedAt": "2026-12-05T13:00:03.491Z",
+    "updatedAt": "2026-12-06T12:57:07.537Z",
     "activeSeries": null,
     "series": {
       "tt0094517": {
@@ -600,7 +600,7 @@
         "lastEpisode": 13,
         "nextSeason": null,
         "nextEpisode": null,
-        "updatedAt": "2026-12-05T13:00:03.491Z",
+        "updatedAt": "2026-12-06T12:57:07.537Z",
         "startedAt": "2026-10-02T20:55:39.954Z"
       },
       "tt6853528": {
@@ -1193,5 +1193,5 @@
       }
     }
   },
-  "durationMs": 74893
+  "durationMs": 74490
 }
