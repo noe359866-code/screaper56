@@ -14,11 +14,10 @@
     "torrentio": "https://torrentio.strem.fun/stream/movie/tt1999167.json",
     "ytztvio": "https://ytztvio.galacticcapsule.workers.dev/stream/movie/tt1999167.json",
     "torrentclaw": "https://torrentclaw.com/api/stremio/stream/movie/tt1999167.json",
-    "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/movie/tt1999167.json",
     "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/movie/tt1999167.json"
   },
   "streamCount": 1,
-  "candidateCount": 79,
+  "candidateCount": 74,
   "picks": [
     {
       "pick": "en",
@@ -70,8 +69,12 @@
   ],
   "errors": [
     {
+      "provider": "aniscraper",
+      "error": "timeout (12s)"
+    },
+    {
       "provider": "brazuca",
-      "error": "HTTP 500"
+      "error": "HTTP 429"
     }
   ],
   "streams": [

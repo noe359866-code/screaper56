@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T00:02:38.915Z",
-  "finishedAt": "2026-12-16T00:03:57.930Z",
+  "generatedAt": "2026-12-16T15:07:15.851Z",
+  "finishedAt": "2026-12-16T15:08:30.439Z",
   "mode": "live",
   "repository": {
     "slug": "noe359866-code/screaper56",
@@ -175,7 +175,7 @@
   "movies": 3,
   "episodes": 0,
   "totalStreams": 3,
-  "totalCandidates": 101,
+  "totalCandidates": 96,
   "picks": {
     "es": 0,
     "en": 3
@@ -242,11 +242,10 @@
         "torrentio": "https://torrentio.strem.fun/stream/movie/tt1999167.json",
         "ytztvio": "https://ytztvio.galacticcapsule.workers.dev/stream/movie/tt1999167.json",
         "torrentclaw": "https://torrentclaw.com/api/stremio/stream/movie/tt1999167.json",
-        "aniscraper": "https://c5541ffce7d3-aniscraper.baby-beamup.club/stream/movie/tt1999167.json",
         "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/movie/tt1999167.json"
       },
       "streamCount": 1,
-      "candidateCount": 79,
+      "candidateCount": 74,
       "picks": [
         {
           "pick": "en",
@@ -298,8 +297,12 @@
       ],
       "errors": [
         {
+          "provider": "aniscraper",
+          "error": "timeout (12s)"
+        },
+        {
           "provider": "brazuca",
-          "error": "HTTP 500"
+          "error": "HTTP 429"
         }
       ]
     },
@@ -469,9 +472,15 @@
   "errors": [
     {
       "id": "tt1999167",
+      "provider": "aniscraper",
+      "label": "Naruto Shippuden the Movie: Blood Prison (2011)",
+      "error": "timeout (12s)"
+    },
+    {
+      "id": "tt1999167",
       "provider": "brazuca",
       "label": "Naruto Shippuden the Movie: Blood Prison (2011)",
-      "error": "HTTP 500"
+      "error": "HTTP 429"
     },
     {
       "id": "tt7525514",
@@ -494,7 +503,7 @@
       "skipped": 0,
       "streams": 0,
       "rateLimited": 0,
-      "avgMs": 268,
+      "avgMs": 324,
       "picks": 0,
       "uniquePicks": 0
     },
@@ -505,7 +514,7 @@
       "skipped": 0,
       "streams": 19,
       "rateLimited": 0,
-      "avgMs": 320,
+      "avgMs": 269,
       "picks": 2,
       "uniquePicks": 1
     },
@@ -516,7 +525,7 @@
       "skipped": 0,
       "streams": 83,
       "rateLimited": 0,
-      "avgMs": 379,
+      "avgMs": 380,
       "picks": 1,
       "uniquePicks": 0
     },
@@ -527,7 +536,7 @@
       "skipped": 0,
       "streams": 4,
       "rateLimited": 0,
-      "avgMs": 825,
+      "avgMs": 930,
       "picks": 1,
       "uniquePicks": 0
     },
@@ -538,18 +547,18 @@
       "skipped": 0,
       "streams": 32,
       "rateLimited": 0,
-      "avgMs": 601,
+      "avgMs": 546,
       "picks": 2,
       "uniquePicks": 1
     },
     "aniscraper": {
       "requests": 3,
-      "ok": 3,
-      "errors": 0,
+      "ok": 2,
+      "errors": 1,
       "skipped": 0,
-      "streams": 8,
+      "streams": 0,
       "rateLimited": 0,
-      "avgMs": 7842,
+      "avgMs": 26012,
       "picks": 0,
       "uniquePicks": 0
     },
@@ -560,7 +569,7 @@
       "skipped": 0,
       "streams": 14,
       "rateLimited": 0,
-      "avgMs": 283,
+      "avgMs": 282,
       "picks": 1,
       "uniquePicks": 0
     },
@@ -570,8 +579,8 @@
       "errors": 3,
       "skipped": 0,
       "streams": 0,
-      "rateLimited": 2,
-      "avgMs": 46322,
+      "rateLimited": 3,
+      "avgMs": 23872,
       "picks": 0,
       "uniquePicks": 0
     }
@@ -588,7 +597,7 @@
   },
   "progress": {
     "version": 1,
-    "updatedAt": "2026-12-16T00:03:57.928Z",
+    "updatedAt": "2026-12-16T15:08:30.437Z",
     "activeSeries": null,
     "series": {
       "tt0094517": {
@@ -600,7 +609,7 @@
         "lastEpisode": 13,
         "nextSeason": null,
         "nextEpisode": null,
-        "updatedAt": "2026-12-16T00:03:57.928Z",
+        "updatedAt": "2026-12-16T15:08:30.437Z",
         "startedAt": "2026-10-02T20:55:39.954Z"
       },
       "tt6853528": {
@@ -1193,5 +1202,5 @@
       }
     }
   },
-  "durationMs": 79015
+  "durationMs": 74588
 }
