@@ -9,6 +9,7 @@
   "year": 1997,
   "imdbRating": "6.0",
   "providerUrls": {
+    "peerflix": "https://peerflix.mov/stream/movie/tt0299910.json",
     "torrentsdb": "https://torrentsdb.com/stream/movie/tt0299910.json",
     "torrentio": "https://torrentio.strem.fun/stream/movie/tt0299910.json",
     "ytztvio": "https://ytztvio.galacticcapsule.workers.dev/stream/movie/tt0299910.json",
@@ -46,7 +47,7 @@
       "infoHash": "d3ecac4210000cd29097c8b8f63d12d99095c90c",
       "fileIdx": null,
       "score": 0.17,
-      "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce"
+      "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce"
     }
   ],
   "missing": [
@@ -62,10 +63,6 @@
   ],
   "warnings": [],
   "errors": [
-    {
-      "provider": "peerflix",
-      "error": "timeout (20s)"
-    },
     {
       "provider": "brazuca",
       "error": "HTTP 429"
@@ -115,7 +112,7 @@
         "udp://tracker.bittor.pw:1337/announce",
         "udp://tracker.corpscorp.online:80/announce",
         "udp://tracker.dler.org:6969/announce",
-        "udp://open.tracker.cl:1337/announce"
+        "http://open.tracker.cl:1337/announce"
       ],
       "sources": [
         "tracker:udp://tracker.opentrackr.org:1337/announce",
@@ -127,10 +124,10 @@
         "tracker:udp://tracker.bittor.pw:1337/announce",
         "tracker:udp://tracker.corpscorp.online:80/announce",
         "tracker:udp://tracker.dler.org:6969/announce",
-        "tracker:udp://open.tracker.cl:1337/announce",
+        "tracker:http://open.tracker.cl:1337/announce",
         "dht:d3ecac4210000cd29097c8b8f63d12d99095c90c"
       ],
-      "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce",
+      "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce",
       "behaviorHints": {
         "bingeGroup": "peerflix-static-en",
         "filename": "Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi"

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T12:50:44.410Z",
-  "finishedAt": "2026-12-28T12:51:57.686Z",
+  "generatedAt": "2026-12-29T12:03:29.697Z",
+  "finishedAt": "2026-12-29T12:04:42.414Z",
   "mode": "live",
   "repository": {
     "slug": "noe359866-code/screaper56",
@@ -175,7 +175,7 @@
   "movies": 3,
   "episodes": 0,
   "totalStreams": 3,
-  "totalCandidates": 102,
+  "totalCandidates": 99,
   "picks": {
     "es": 0,
     "en": 3
@@ -197,12 +197,12 @@
       "udp://open.stealth.si:80/announce",
       "udp://tracker.torrent.eu.org:451/announce",
       "udp://open.demonii.com:1337/announce",
-      "udp://open.tracker.cl:1337/announce",
+      "http://open.tracker.cl:1337/announce",
+      "udp://exodus.desync.com:6969/announce",
       "udp://tracker.qu.ax:6969/announce",
       "udp://tracker.theoks.net:6969/announce",
       "udp://tracker-udp.gbitt.info:80/announce",
-      "udp://tracker.startwork.cv:1337/announce",
-      "udp://tracker.bittor.pw:1337/announce"
+      "udp://tracker.startwork.cv:1337/announce"
     ]
   },
   "meta": {
@@ -237,6 +237,7 @@
       "year": 2014,
       "imdbRating": "7.1",
       "providerUrls": {
+        "peerflix": "https://peerflix.mov/stream/movie/tt1999167.json",
         "torrentsdb": "https://torrentsdb.com/stream/movie/tt1999167.json",
         "torrentio": "https://torrentio.strem.fun/stream/movie/tt1999167.json",
         "ytztvio": "https://ytztvio.galacticcapsule.workers.dev/stream/movie/tt1999167.json",
@@ -245,7 +246,7 @@
         "stremthru": "https://stremthru.13377001.xyz/stremio/torz/eyJzdG9yZXMiOlt7ImMiOiJwMnAiLCJ0IjoiIn1dfQ==/stream/movie/tt1999167.json"
       },
       "streamCount": 1,
-      "candidateCount": 80,
+      "candidateCount": 77,
       "picks": [
         {
           "pick": "en",
@@ -276,7 +277,7 @@
           "infoHash": "d4cf4d5d2e86157c805fb135705dd09a15a5adf7",
           "fileIdx": 7,
           "score": 6.56,
-          "magnetUrl": "magnet:?xt=urn:btih:d4cf4d5d2e86157c805fb135705dd09a15a5adf7&dn=Gekijouban%20Naruto%20Shippuuden%3A%20Hi%20no%20Ishi%20o%20Tsugu%20Mono&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.startwork.cv%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:d4cf4d5d2e86157c805fb135705dd09a15a5adf7&dn=Gekijouban%20Naruto%20Shippuuden%3A%20Hi%20no%20Ishi%20o%20Tsugu%20Mono&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.startwork.cv%3A1337%2Fannounce"
         }
       ],
       "missing": [
@@ -297,10 +298,6 @@
       ],
       "errors": [
         {
-          "provider": "peerflix",
-          "error": "timeout (20s)"
-        },
-        {
           "provider": "brazuca",
           "error": "HTTP 429"
         }
@@ -317,6 +314,7 @@
       "year": 2018,
       "imdbRating": "7.3",
       "providerUrls": {
+        "peerflix": "https://peerflix.mov/stream/movie/tt7525514.json",
         "torrentsdb": "https://torrentsdb.com/stream/movie/tt7525514.json",
         "torrentio": "https://torrentio.strem.fun/stream/movie/tt7525514.json",
         "ytztvio": "https://ytztvio.galacticcapsule.workers.dev/stream/movie/tt7525514.json",
@@ -364,7 +362,7 @@
           "infoHash": "5a27824f286810c0014246612077f70e38b37ce7",
           "fileIdx": 0,
           "score": 7.19,
-          "magnetUrl": "magnet:?xt=urn:btih:5a27824f286810c0014246612077f70e38b37ce7&dn=Bad%20Reputation%202018%201080p%20WEBRip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:5a27824f286810c0014246612077f70e38b37ce7&dn=Bad%20Reputation%202018%201080p%20WEBRip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce"
         }
       ],
       "missing": [
@@ -387,10 +385,6 @@
       "warnings": [],
       "errors": [
         {
-          "provider": "peerflix",
-          "error": "timeout (20s)"
-        },
-        {
           "provider": "brazuca",
           "error": "HTTP 429"
         }
@@ -407,6 +401,7 @@
       "year": 1997,
       "imdbRating": "6.0",
       "providerUrls": {
+        "peerflix": "https://peerflix.mov/stream/movie/tt0299910.json",
         "torrentsdb": "https://torrentsdb.com/stream/movie/tt0299910.json",
         "torrentio": "https://torrentio.strem.fun/stream/movie/tt0299910.json",
         "ytztvio": "https://ytztvio.galacticcapsule.workers.dev/stream/movie/tt0299910.json",
@@ -444,7 +439,7 @@
           "infoHash": "d3ecac4210000cd29097c8b8f63d12d99095c90c",
           "fileIdx": null,
           "score": 0.17,
-          "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce"
+          "magnetUrl": "magnet:?xt=urn:btih:d3ecac4210000cd29097c8b8f63d12d99095c90c&dn=Full.Metal.Yakuza.1997.DVDRip.Xvid.RoHardSubbed-lotus.avi&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce"
         }
       ],
       "missing": [
@@ -461,10 +456,6 @@
       "warnings": [],
       "errors": [
         {
-          "provider": "peerflix",
-          "error": "timeout (20s)"
-        },
-        {
           "provider": "brazuca",
           "error": "HTTP 429"
         }
@@ -478,33 +469,15 @@
   "errors": [
     {
       "id": "tt1999167",
-      "provider": "peerflix",
-      "label": "Naruto Shippuden the Movie: Blood Prison (2011)",
-      "error": "timeout (20s)"
-    },
-    {
-      "id": "tt1999167",
       "provider": "brazuca",
       "label": "Naruto Shippuden the Movie: Blood Prison (2011)",
       "error": "HTTP 429"
     },
     {
       "id": "tt7525514",
-      "provider": "peerflix",
-      "label": "Bad Reputation (2018)",
-      "error": "timeout (20s)"
-    },
-    {
-      "id": "tt7525514",
       "provider": "brazuca",
       "label": "Bad Reputation (2018)",
       "error": "HTTP 429"
-    },
-    {
-      "id": "tt0299910",
-      "provider": "peerflix",
-      "label": "Full Metal Yakuza (1997)",
-      "error": "timeout (20s)"
     },
     {
       "id": "tt0299910",
@@ -516,12 +489,12 @@
   "perProviderStats": {
     "peerflix": {
       "requests": 3,
-      "ok": 0,
-      "errors": 3,
+      "ok": 3,
+      "errors": 0,
       "skipped": 0,
       "streams": 0,
       "rateLimited": 0,
-      "avgMs": 62438,
+      "avgMs": 204,
       "picks": 0,
       "uniquePicks": 0
     },
@@ -532,7 +505,7 @@
       "skipped": 0,
       "streams": 19,
       "rateLimited": 0,
-      "avgMs": 213,
+      "avgMs": 198,
       "picks": 2,
       "uniquePicks": 1
     },
@@ -543,7 +516,7 @@
       "skipped": 0,
       "streams": 83,
       "rateLimited": 0,
-      "avgMs": 212,
+      "avgMs": 310,
       "picks": 1,
       "uniquePicks": 0
     },
@@ -554,7 +527,7 @@
       "skipped": 0,
       "streams": 4,
       "rateLimited": 0,
-      "avgMs": 451,
+      "avgMs": 565,
       "picks": 1,
       "uniquePicks": 0
     },
@@ -565,7 +538,7 @@
       "skipped": 0,
       "streams": 32,
       "rateLimited": 0,
-      "avgMs": 324,
+      "avgMs": 357,
       "picks": 2,
       "uniquePicks": 1
     },
@@ -576,7 +549,7 @@
       "skipped": 0,
       "streams": 8,
       "rateLimited": 0,
-      "avgMs": 2439,
+      "avgMs": 3757,
       "picks": 0,
       "uniquePicks": 0
     },
@@ -587,7 +560,7 @@
       "skipped": 0,
       "streams": 14,
       "rateLimited": 0,
-      "avgMs": 220,
+      "avgMs": 361,
       "picks": 1,
       "uniquePicks": 0
     },
@@ -598,7 +571,7 @@
       "skipped": 0,
       "streams": 0,
       "rateLimited": 3,
-      "avgMs": 23344,
+      "avgMs": 22804,
       "picks": 0,
       "uniquePicks": 0
     }
@@ -615,7 +588,7 @@
   },
   "progress": {
     "version": 1,
-    "updatedAt": "2026-12-28T12:51:57.684Z",
+    "updatedAt": "2026-12-29T12:04:42.412Z",
     "activeSeries": null,
     "series": {
       "tt0094517": {
@@ -627,7 +600,7 @@
         "lastEpisode": 13,
         "nextSeason": null,
         "nextEpisode": null,
-        "updatedAt": "2026-12-28T12:51:57.684Z",
+        "updatedAt": "2026-12-29T12:04:42.412Z",
         "startedAt": "2026-10-02T20:55:39.954Z"
       },
       "tt6853528": {
@@ -1220,5 +1193,5 @@
       }
     }
   },
-  "durationMs": 73276
+  "durationMs": 72717
 }
